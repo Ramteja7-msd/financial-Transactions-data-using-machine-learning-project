@@ -1,0 +1,1001 @@
+Transaction_ID,Date,Customer_ID,Account_Type,Transaction_Type,Amount,Balance_After_Transaction,Category,Payment_Method,City
+T0001,2025-11-24,C5506,Current,Credit,1348.04,51348.04,Bills,Card,Kolkata
+T0002,2025-02-22,C1520,Savings,Credit,29565.58,80913.62,Travel,Card,Mumbai
+T0003,2025-09-16,C9928,Salary,Credit,28106.13,109019.75,Bills,Net Banking,Chennai
+T0004,2025-05-23,C3615,Salary,Credit,37964.49,146984.24,Entertainment,Cash,Mumbai
+T0005,2025-04-21,C7224,Savings,Debit,5200.29,141783.95,Entertainment,Cash,Chennai
+T0006,2025-05-16,C9785,Savings,Credit,36513.62,178297.57,Healthcare,UPI,Chennai
+T0007,2025-05-31,C2139,Savings,Debit,28909.87,149387.7,Bills,Cash,Delhi
+T0008,2025-04-30,C8428,Business,Credit,19068.3,168456.0,Shopping,Cash,Hyderabad
+T0009,2025-04-18,C2169,Current,Debit,35120.83,133335.17,Bills,Card,Bengaluru
+T0010,2025-07-14,C4598,Business,Debit,49477.22,83857.95,Food,Card,Delhi
+T0011,2025-06-11,C4456,Business,Debit,13460.27,70397.68,Bills,Net Banking,Bengaluru
+T0012,2025-11-26,C3287,Current,Debit,7229.29,63168.39,Salary,Net Banking,Chennai
+T0013,2025-07-24,C3266,Salary,Debit,11044.11,52124.28,Travel,UPI,Delhi
+T0014,2025-03-20,C7916,Savings,Credit,39624.76,91749.04,Healthcare,Net Banking,Chennai
+T0015,2025-08-28,C1188,Savings,Debit,48556.81,43192.23,Salary,Cash,Delhi
+T0016,2025-05-31,C1053,Business,Debit,7992.07,35200.16,Shopping,UPI,Kolkata
+T0017,2025-06-02,C3646,Savings,Credit,7726.68,42926.84,Entertainment,Net Banking,Delhi
+T0018,2025-02-27,C6038,Current,Debit,43948.22,-1021.38,Food,Card,Chennai
+T0019,2025-02-10,C2133,Current,Credit,36622.19,35600.81,Shopping,Net Banking,Chennai
+T0020,2025-03-26,C7932,Current,Debit,26430.92,9169.89,Bills,Cash,Bengaluru
+T0021,2025-12-10,C9479,Salary,Debit,21961.19,-12791.3,Travel,Card,Mumbai
+T0022,2025-02-02,C4770,Current,Debit,1149.61,-13940.91,Food,UPI,Kolkata
+T0023,2025-11-20,C1514,Business,Credit,11524.2,-2416.71,Travel,Card,Hyderabad
+T0024,2025-12-09,C3167,Salary,Debit,10790.42,-13207.13,Bills,Net Banking,Bengaluru
+T0025,2025-04-08,C8062,Business,Credit,4936.85,-8270.28,Healthcare,Net Banking,Bengaluru
+T0026,2025-01-28,C6559,Savings,Credit,3124.57,-5145.71,Bills,Card,Mumbai
+T0027,2025-10-02,C4006,Business,Debit,7095.1,-12240.81,Education,Card,Delhi
+T0028,2025-08-15,C9856,Savings,Credit,2624.36,-9616.45,Travel,Card,Mumbai
+T0029,2025-07-28,C7570,Savings,Debit,24119.79,-33736.24,Shopping,Net Banking,Delhi
+T0030,2025-07-19,C8454,Business,Debit,46333.25,-80069.49,Healthcare,Net Banking,Mumbai
+T0031,2025-04-08,C1958,Savings,Debit,10963.27,-91032.76,Entertainment,UPI,Delhi
+T0032,2025-10-27,C9701,Current,Debit,25192.23,-116224.99,Food,UPI,Mumbai
+T0033,2025-02-05,C4853,Salary,Credit,33793.11,-82431.88,Travel,Card,Chennai
+T0034,2025-11-01,C7868,Business,Credit,31007.14,-51424.74,Salary,Card,Kolkata
+T0035,2025-06-10,C3144,Business,Credit,13354.16,-38070.58,Education,Cash,Delhi
+T0036,2025-01-05,C2638,Savings,Debit,31095.85,-69166.43,Bills,Cash,Mumbai
+T0037,2025-06-28,C7054,Business,Credit,43975.59,-25190.84,Shopping,Net Banking,Chennai
+T0038,2025-12-27,C9666,Savings,Debit,30622.72,-55813.56,Salary,UPI,Mumbai
+T0039,2025-05-16,C3546,Business,Credit,44496.66,-11316.9,Salary,Card,Kolkata
+T0040,2025-06-25,C5325,Salary,Credit,34406.11,23089.21,Salary,UPI,Delhi
+T0041,2025-11-21,C1722,Savings,Debit,41484.47,-18395.26,Entertainment,Card,Kolkata
+T0042,2025-05-15,C8007,Savings,Credit,37087.42,18692.16,Travel,UPI,Kolkata
+T0043,2025-03-18,C3426,Salary,Credit,41746.29,60438.45,Shopping,UPI,Hyderabad
+T0044,2025-07-06,C4441,Current,Credit,44956.34,105394.79,Travel,Cash,Chennai
+T0045,2025-07-28,C4878,Current,Credit,46295.61,151690.4,Shopping,Net Banking,Delhi
+T0046,2025-04-02,C7745,Current,Debit,39141.09,112549.31,Salary,Card,Kolkata
+T0047,2025-02-25,C8711,Current,Debit,43621.12,68928.19,Bills,Net Banking,Hyderabad
+T0048,2025-06-06,C4164,Salary,Credit,11223.89,80152.08,Entertainment,Cash,Delhi
+T0049,2025-05-23,C7548,Business,Debit,32109.94,48042.14,Food,UPI,Hyderabad
+T0050,2025-04-02,C8119,Business,Debit,2009.03,46033.11,Entertainment,Net Banking,Chennai
+T0051,2025-09-19,C4114,Business,Credit,19321.25,65354.36,Food,Net Banking,Delhi
+T0052,2025-09-24,C2146,Business,Credit,18274.65,83629.01,Entertainment,UPI,Kolkata
+T0053,2025-06-03,C6344,Salary,Debit,33377.96,50251.05,Salary,Card,Mumbai
+T0054,2025-08-04,C3851,Business,Debit,33898.17,16352.88,Healthcare,UPI,Hyderabad
+T0055,2025-05-27,C6279,Salary,Credit,21551.42,37904.3,Education,Net Banking,Kolkata
+T0056,2025-04-20,C3780,Savings,Debit,39707.4,-1803.1,Salary,Cash,Delhi
+T0057,2025-05-01,C4262,Current,Debit,11309.57,-13112.67,Food,UPI,Mumbai
+T0058,2025-09-01,C4185,Salary,Credit,22825.27,9712.6,Education,Net Banking,Mumbai
+T0059,2025-03-17,C2746,Salary,Credit,44643.73,54356.33,Bills,Card,Kolkata
+T0060,2025-09-23,C5082,Savings,Debit,2605.9,51750.43,Education,Card,Bengaluru
+T0061,2025-12-08,C8251,Salary,Debit,47506.98,4243.45,Education,Card,Kolkata
+T0062,2025-09-01,C5050,Business,Debit,13033.66,-8790.21,Education,Card,Hyderabad
+T0063,2025-08-14,C4841,Business,Credit,35705.89,26915.68,Entertainment,Cash,Chennai
+T0064,2025-02-11,C7275,Current,Credit,7626.45,34542.13,Bills,UPI,Bengaluru
+T0065,2025-07-28,C7812,Savings,Debit,27176.3,7365.83,Bills,Net Banking,Bengaluru
+T0066,2025-10-27,C7232,Salary,Credit,42850.93,50216.76,Food,Cash,Hyderabad
+T0067,2025-07-19,C9947,Current,Debit,26957.21,23259.55,Education,Card,Hyderabad
+T0068,2025-08-12,C6507,Salary,Debit,1548.34,21711.21,Shopping,Net Banking,Mumbai
+T0069,2025-11-15,C1444,Savings,Credit,45355.75,67066.96,Healthcare,Card,Bengaluru
+T0070,2025-04-04,C6363,Current,Credit,13081.8,80148.76,Education,Cash,Hyderabad
+T0071,2025-07-14,C7906,Business,Debit,37625.29,42523.47,Travel,Net Banking,Delhi
+T0072,2025-10-04,C6733,Current,Credit,49995.4,92518.87,Travel,UPI,Delhi
+T0073,2025-05-07,C3496,Current,Credit,41977.52,134496.39,Shopping,Net Banking,Kolkata
+T0074,2025-02-28,C5198,Business,Credit,23305.2,157801.59,Shopping,UPI,Mumbai
+T0075,2025-06-09,C6111,Salary,Credit,28976.37,186777.96,Healthcare,Card,Delhi
+T0076,2025-10-31,C5941,Savings,Credit,5184.88,191962.84,Food,Cash,Chennai
+T0077,2025-08-08,C6590,Savings,Debit,3540.94,188421.9,Healthcare,Net Banking,Delhi
+T0078,2025-08-10,C8532,Current,Debit,31815.7,156606.2,Healthcare,Card,Kolkata
+T0079,2025-09-25,C9817,Salary,Debit,30834.03,125772.17,Education,Net Banking,Kolkata
+T0080,2025-10-31,C5022,Savings,Debit,16183.0,109589.17,Salary,Net Banking,Mumbai
+T0081,2025-08-26,C9098,Business,Debit,16886.19,92702.98,Shopping,Net Banking,Mumbai
+T0082,2025-07-01,C5526,Savings,Debit,17082.91,75620.07,Bills,UPI,Mumbai
+T0083,2025-07-28,C4937,Salary,Debit,27803.29,47816.78,Education,Net Banking,Delhi
+T0084,2025-02-17,C4986,Business,Debit,11157.66,36659.12,Entertainment,Net Banking,Chennai
+T0085,2025-09-29,C6419,Business,Debit,21332.64,15326.48,Education,Cash,Hyderabad
+T0086,2025-05-09,C4155,Business,Credit,6120.73,21447.21,Travel,Card,Mumbai
+T0087,2025-04-21,C9595,Business,Debit,13897.33,7549.88,Travel,Card,Hyderabad
+T0088,2025-04-27,C1231,Current,Debit,9054.13,-1504.25,Salary,UPI,Delhi
+T0089,2025-10-11,C3068,Salary,Debit,34901.13,-36405.38,Travel,UPI,Chennai
+T0090,2025-05-26,C6582,Current,Debit,23987.84,-60393.22,Food,Cash,Bengaluru
+T0091,2025-02-28,C2213,Savings,Credit,20095.3,-40297.92,Shopping,Card,Chennai
+T0092,2025-06-05,C2940,Salary,Credit,49696.51,9398.59,Bills,Net Banking,Bengaluru
+T0093,2025-08-15,C8025,Business,Debit,43022.32,-33623.73,Food,UPI,Mumbai
+T0094,2025-11-17,C2330,Current,Credit,13305.84,-20317.89,Bills,Card,Chennai
+T0095,2025-02-08,C8381,Salary,Credit,233.52,-20084.37,Salary,UPI,Mumbai
+T0096,2025-05-28,C8438,Savings,Debit,35179.08,-55263.45,Bills,Cash,Kolkata
+T0097,2025-10-29,C9922,Current,Credit,21314.43,-33949.02,Shopping,Cash,Mumbai
+T0098,2025-02-06,C6039,Business,Credit,8379.55,-25569.47,Education,UPI,Bengaluru
+T0099,2025-12-19,C5460,Salary,Debit,35016.71,-60586.18,Education,UPI,Chennai
+T0100,2025-01-21,C5102,Savings,Debit,36753.24,-97339.42,Travel,Card,Kolkata
+T0101,2025-10-22,C5415,Savings,Credit,49978.66,-47360.76,Shopping,Net Banking,Chennai
+T0102,2025-11-30,C3973,Salary,Debit,45812.03,-93172.79,Education,UPI,Bengaluru
+T0103,2025-06-28,C2713,Current,Debit,16732.09,-109904.88,Entertainment,Net Banking,Kolkata
+T0104,2025-09-11,C7561,Savings,Debit,33162.92,-143067.8,Education,UPI,Hyderabad
+T0105,2025-05-10,C7622,Savings,Debit,5884.49,-148952.29,Education,Net Banking,Delhi
+T0106,2025-04-07,C9167,Salary,Debit,31169.43,-180121.72,Food,Card,Hyderabad
+T0107,2025-10-09,C8178,Salary,Credit,46390.87,-133730.85,Travel,UPI,Kolkata
+T0108,2025-11-08,C6091,Savings,Credit,35518.16,-98212.69,Healthcare,UPI,Mumbai
+T0109,2025-02-28,C3522,Salary,Debit,47358.33,-145571.02,Salary,Cash,Bengaluru
+T0110,2025-09-05,C3369,Salary,Debit,12262.17,-157833.19,Bills,Card,Delhi
+T0111,2025-05-22,C9318,Business,Debit,17059.77,-174892.96,Food,Cash,Kolkata
+T0112,2025-06-02,C8316,Salary,Debit,43276.5,-218169.46,Entertainment,Cash,Chennai
+T0113,2025-10-06,C6272,Current,Debit,22821.7,-240991.16,Bills,Net Banking,Mumbai
+T0114,2025-07-30,C8749,Salary,Credit,15977.0,-225014.16,Healthcare,Card,Bengaluru
+T0115,2025-01-19,C6439,Savings,Credit,25164.33,-199849.83,Education,UPI,Chennai
+T0116,2025-08-22,C7717,Current,Credit,36149.95,-163699.88,Travel,Net Banking,Hyderabad
+T0117,2025-06-23,C6383,Salary,Debit,32526.85,-196226.73,Entertainment,Net Banking,Chennai
+T0118,2025-01-19,C5708,Current,Credit,11815.04,-184411.69,Travel,Net Banking,Delhi
+T0119,2025-11-21,C5906,Savings,Credit,22239.56,-162172.13,Food,Cash,Delhi
+T0120,2025-05-31,C3385,Current,Debit,18804.57,-180976.7,Healthcare,Card,Mumbai
+T0121,2025-03-31,C7267,Current,Credit,30513.64,-150463.06,Education,Card,Mumbai
+T0122,2025-08-25,C1153,Salary,Debit,23032.57,-173495.63,Salary,Card,Delhi
+T0123,2025-08-15,C5901,Salary,Debit,49383.82,-222879.45,Salary,Net Banking,Hyderabad
+T0124,2025-04-12,C2747,Current,Debit,42681.44,-265560.89,Healthcare,Cash,Chennai
+T0125,2025-06-01,C7484,Business,Debit,1194.79,-266755.68,Food,UPI,Chennai
+T0126,2025-09-12,C4770,Business,Debit,38809.47,-305565.15,Bills,Card,Chennai
+T0127,2025-05-09,C1645,Business,Credit,31449.58,-274115.57,Education,UPI,Chennai
+T0128,2025-07-06,C5835,Business,Credit,4597.66,-269517.91,Healthcare,Card,Mumbai
+T0129,2025-03-09,C5465,Current,Debit,26589.53,-296107.44,Salary,Net Banking,Hyderabad
+T0130,2025-06-23,C2233,Current,Credit,23469.74,-272637.7,Bills,Net Banking,Chennai
+T0131,2025-07-07,C1228,Business,Credit,39555.03,-233082.67,Travel,Net Banking,Hyderabad
+T0132,2025-12-11,C7086,Savings,Debit,29269.55,-262352.22,Bills,Net Banking,Delhi
+T0133,2025-11-14,C4626,Savings,Debit,45771.27,-308123.49,Education,Cash,Kolkata
+T0134,2025-07-29,C1609,Business,Credit,7074.87,-301048.62,Education,UPI,Delhi
+T0135,2025-05-01,C7078,Salary,Credit,19493.43,-281555.19,Shopping,Net Banking,Kolkata
+T0136,2025-02-20,C5583,Savings,Debit,30821.05,-312376.24,Entertainment,Card,Bengaluru
+T0137,2025-08-16,C2627,Business,Credit,42786.96,-269589.28,Entertainment,UPI,Bengaluru
+T0138,2025-05-22,C8450,Savings,Credit,48413.52,-221175.76,Bills,UPI,Delhi
+T0139,2025-06-20,C4362,Savings,Credit,49442.16,-171733.6,Bills,Card,Mumbai
+T0140,2025-06-18,C1046,Business,Credit,39453.32,-132280.28,Shopping,Card,Chennai
+T0141,2025-05-09,C1422,Current,Credit,5585.32,-126694.96,Food,Cash,Mumbai
+T0142,2025-10-29,C5347,Savings,Debit,887.48,-127582.44,Shopping,Net Banking,Chennai
+T0143,2025-02-28,C6931,Savings,Credit,23864.67,-103717.77,Education,Card,Chennai
+T0144,2025-01-23,C1510,Savings,Debit,22956.32,-126674.09,Education,Net Banking,Bengaluru
+T0145,2025-12-18,C8267,Savings,Credit,24564.42,-102109.67,Travel,Cash,Chennai
+T0146,2025-03-17,C9984,Business,Credit,6396.96,-95712.71,Healthcare,Cash,Bengaluru
+T0147,2025-09-16,C2874,Current,Debit,5049.01,-100761.72,Healthcare,Net Banking,Mumbai
+T0148,2025-07-31,C7532,Salary,Debit,41388.22,-142149.94,Travel,Cash,Bengaluru
+T0149,2025-06-10,C3500,Salary,Debit,18777.62,-160927.56,Travel,UPI,Delhi
+T0150,2025-02-17,C7105,Current,Debit,4918.57,-165846.13,Food,Cash,Kolkata
+T0151,2025-03-04,C7929,Savings,Debit,17744.54,-183590.67,Salary,Cash,Hyderabad
+T0152,2025-02-23,C8900,Current,Credit,7821.04,-175769.63,Travel,Cash,Chennai
+T0153,2025-07-08,C4705,Salary,Credit,38154.02,-137615.61,Food,Cash,Delhi
+T0154,2025-04-03,C6062,Business,Debit,35164.67,-172780.28,Entertainment,UPI,Mumbai
+T0155,2025-03-15,C1502,Savings,Debit,3572.31,-176352.59,Bills,Net Banking,Bengaluru
+T0156,2025-08-21,C6105,Business,Debit,7954.72,-184307.31,Travel,UPI,Mumbai
+T0157,2025-03-22,C5458,Salary,Credit,33731.04,-150576.27,Healthcare,Net Banking,Chennai
+T0158,2025-08-15,C9394,Savings,Debit,13731.03,-164307.3,Entertainment,Net Banking,Delhi
+T0159,2025-05-26,C6053,Savings,Debit,26394.01,-190701.31,Bills,Net Banking,Chennai
+T0160,2025-01-29,C4460,Current,Credit,10300.71,-180400.6,Salary,Cash,Hyderabad
+T0161,2025-03-03,C8055,Current,Credit,24919.53,-155481.07,Shopping,Net Banking,Chennai
+T0162,2025-12-27,C6802,Savings,Credit,25063.09,-130417.98,Healthcare,UPI,Bengaluru
+T0163,2025-01-10,C6129,Salary,Debit,46066.01,-176483.99,Healthcare,Net Banking,Hyderabad
+T0164,2025-02-28,C6321,Current,Debit,1140.74,-177624.73,Education,Cash,Delhi
+T0165,2025-08-12,C7560,Savings,Credit,12241.49,-165383.24,Healthcare,Cash,Kolkata
+T0166,2025-06-23,C3754,Savings,Credit,16720.12,-148663.12,Travel,Card,Hyderabad
+T0167,2025-06-29,C3399,Business,Credit,11889.82,-136773.3,Bills,Card,Chennai
+T0168,2025-03-20,C9095,Salary,Credit,8939.59,-127833.71,Education,Cash,Kolkata
+T0169,2025-06-11,C8682,Salary,Credit,22044.16,-105789.55,Salary,Cash,Chennai
+T0170,2025-01-29,C6085,Salary,Debit,25416.11,-131205.66,Education,UPI,Delhi
+T0171,2025-07-08,C2479,Salary,Debit,3928.88,-135134.54,Education,UPI,Bengaluru
+T0172,2025-10-20,C8792,Current,Credit,16144.19,-118990.35,Food,Net Banking,Delhi
+T0173,2025-06-25,C3827,Savings,Credit,25277.0,-93713.35,Bills,Net Banking,Bengaluru
+T0174,2025-09-26,C5634,Salary,Credit,18258.51,-75454.84,Healthcare,Cash,Kolkata
+T0175,2025-11-03,C6482,Savings,Credit,39482.42,-35972.42,Entertainment,UPI,Chennai
+T0176,2025-12-14,C3463,Business,Debit,14278.93,-50251.35,Travel,Card,Hyderabad
+T0177,2025-06-08,C2388,Business,Debit,6534.69,-56786.04,Healthcare,Cash,Mumbai
+T0178,2025-12-10,C7937,Business,Credit,32336.64,-24449.4,Food,Cash,Hyderabad
+T0179,2025-04-03,C8967,Current,Credit,17152.44,-7296.96,Bills,Card,Mumbai
+T0180,2025-02-09,C2657,Savings,Debit,42236.98,-49533.94,Entertainment,Card,Chennai
+T0181,2025-07-12,C3712,Salary,Credit,8196.14,-41337.8,Food,Net Banking,Hyderabad
+T0182,2025-12-13,C5668,Salary,Credit,48482.47,7144.67,Bills,Card,Hyderabad
+T0183,2025-08-29,C8218,Salary,Credit,18455.26,25599.93,Salary,Net Banking,Chennai
+T0184,2025-09-28,C4271,Current,Debit,48316.78,-22716.85,Salary,UPI,Kolkata
+T0185,2025-09-04,C2680,Savings,Debit,27771.58,-50488.43,Salary,UPI,Mumbai
+T0186,2025-05-20,C3414,Salary,Debit,45274.78,-95763.21,Travel,Card,Bengaluru
+T0187,2025-06-28,C7495,Business,Credit,20803.36,-74959.85,Bills,Net Banking,Delhi
+T0188,2025-07-11,C2623,Business,Credit,1506.56,-73453.29,Shopping,Card,Delhi
+T0189,2025-05-27,C3273,Salary,Debit,34833.99,-108287.28,Education,UPI,Delhi
+T0190,2025-01-10,C3449,Salary,Debit,10861.17,-119148.45,Travel,Cash,Mumbai
+T0191,2025-06-04,C7878,Salary,Credit,2482.7,-116665.75,Travel,UPI,Bengaluru
+T0192,2025-11-02,C4963,Current,Credit,31634.55,-85031.2,Salary,Net Banking,Delhi
+T0193,2025-11-11,C7825,Current,Debit,12104.16,-97135.36,Travel,Cash,Delhi
+T0194,2025-09-27,C8702,Savings,Credit,19583.64,-77551.72,Healthcare,Cash,Hyderabad
+T0195,2025-01-09,C6649,Current,Debit,39447.15,-116998.87,Travel,Cash,Mumbai
+T0196,2025-01-23,C3868,Salary,Debit,27346.09,-144344.96,Education,Card,Mumbai
+T0197,2025-02-02,C4302,Savings,Debit,1945.49,-146290.45,Bills,UPI,Hyderabad
+T0198,2025-06-08,C9897,Salary,Debit,49457.22,-195747.67,Salary,UPI,Kolkata
+T0199,2025-04-08,C1783,Business,Debit,17913.01,-213660.68,Salary,UPI,Hyderabad
+T0200,2025-08-12,C7334,Business,Debit,37191.05,-250851.73,Shopping,Net Banking,Kolkata
+T0201,2025-09-12,C9507,Business,Debit,46223.09,-297074.82,Travel,Net Banking,Delhi
+T0202,2025-08-09,C6262,Savings,Credit,27319.17,-269755.65,Travel,Cash,Kolkata
+T0203,2025-06-01,C7981,Current,Debit,22351.2,-292106.85,Education,Cash,Bengaluru
+T0204,2025-01-22,C8126,Business,Debit,30781.09,-322887.94,Food,UPI,Kolkata
+T0205,2025-11-23,C3621,Savings,Debit,18229.23,-341117.17,Shopping,Net Banking,Delhi
+T0206,2025-03-06,C7001,Business,Credit,11876.17,-329241.0,Healthcare,UPI,Chennai
+T0207,2025-03-20,C7095,Salary,Debit,47446.29,-376687.29,Travel,Card,Chennai
+T0208,2025-07-07,C5566,Current,Debit,15787.83,-392475.12,Travel,UPI,Kolkata
+T0209,2025-04-06,C2929,Business,Debit,25935.49,-418410.61,Salary,Net Banking,Mumbai
+T0210,2025-11-10,C9047,Current,Debit,34729.63,-453140.24,Travel,Card,Delhi
+T0211,2025-08-20,C8292,Savings,Credit,44944.08,-408196.16,Entertainment,Cash,Kolkata
+T0212,2025-02-03,C3580,Current,Debit,44577.45,-452773.61,Entertainment,Card,Delhi
+T0213,2025-04-13,C9094,Savings,Credit,11913.14,-440860.47,Entertainment,Cash,Bengaluru
+T0214,2025-10-10,C2412,Savings,Credit,30636.22,-410224.25,Salary,Net Banking,Kolkata
+T0215,2025-09-03,C2208,Current,Debit,38481.31,-448705.56,Entertainment,UPI,Bengaluru
+T0216,2025-08-27,C3981,Current,Debit,6503.9,-455209.46,Healthcare,UPI,Delhi
+T0217,2025-09-23,C3653,Business,Credit,15275.81,-439933.65,Bills,Cash,Chennai
+T0218,2025-05-26,C5496,Current,Credit,12605.2,-427328.45,Salary,UPI,Chennai
+T0219,2025-11-25,C3526,Current,Credit,29631.24,-397697.21,Entertainment,UPI,Delhi
+T0220,2025-02-11,C5336,Current,Credit,47432.49,-350264.72,Healthcare,UPI,Bengaluru
+T0221,2025-11-18,C5949,Salary,Debit,32131.17,-382395.89,Bills,Net Banking,Hyderabad
+T0222,2025-08-21,C3589,Salary,Credit,34461.82,-347934.07,Healthcare,Net Banking,Bengaluru
+T0223,2025-04-15,C6121,Business,Debit,30372.35,-378306.42,Entertainment,Net Banking,Mumbai
+T0224,2025-07-09,C8642,Savings,Credit,16023.88,-362282.54,Salary,Net Banking,Mumbai
+T0225,2025-03-14,C7293,Salary,Credit,2625.2,-359657.34,Bills,Card,Hyderabad
+T0226,2025-10-23,C3610,Salary,Debit,9572.72,-369230.06,Education,Net Banking,Hyderabad
+T0227,2025-09-12,C7442,Salary,Credit,4593.45,-364636.61,Bills,Card,Chennai
+T0228,2025-06-30,C9108,Salary,Credit,2621.97,-362014.64,Salary,UPI,Delhi
+T0229,2025-08-09,C6992,Salary,Credit,44134.54,-317880.1,Entertainment,UPI,Bengaluru
+T0230,2025-01-27,C5728,Savings,Credit,18189.94,-299690.16,Healthcare,Net Banking,Chennai
+T0231,2025-05-24,C2584,Salary,Credit,6520.3,-293169.86,Entertainment,Cash,Chennai
+T0232,2025-07-07,C9341,Salary,Credit,10032.99,-283136.87,Food,UPI,Delhi
+T0233,2025-03-12,C9508,Salary,Debit,40217.9,-323354.77,Shopping,Card,Hyderabad
+T0234,2025-11-10,C5902,Business,Debit,8208.85,-331563.62,Education,Cash,Bengaluru
+T0235,2025-01-09,C2795,Salary,Debit,16628.86,-348192.48,Salary,UPI,Chennai
+T0236,2025-08-31,C4728,Savings,Debit,48356.83,-396549.31,Education,Card,Chennai
+T0237,2025-11-19,C4968,Savings,Debit,7474.01,-404023.32,Travel,Card,Delhi
+T0238,2025-08-14,C7765,Current,Debit,20997.14,-425020.46,Healthcare,Net Banking,Kolkata
+T0239,2025-02-01,C6325,Salary,Credit,25982.29,-399038.17,Healthcare,Cash,Mumbai
+T0240,2025-08-24,C5331,Salary,Debit,27359.03,-426397.2,Bills,Card,Hyderabad
+T0241,2025-10-13,C5876,Business,Debit,11320.87,-437718.07,Bills,Net Banking,Hyderabad
+T0242,2025-09-03,C5480,Business,Debit,28068.33,-465786.4,Travel,Net Banking,Bengaluru
+T0243,2025-06-26,C5712,Savings,Credit,14593.59,-451192.81,Entertainment,Net Banking,Kolkata
+T0244,2025-05-12,C9824,Business,Debit,10777.94,-461970.75,Salary,Card,Delhi
+T0245,2025-11-12,C9700,Current,Credit,12198.66,-449772.09,Bills,UPI,Delhi
+T0246,2025-07-31,C2647,Current,Debit,35896.17,-485668.26,Food,Card,Bengaluru
+T0247,2025-12-01,C4267,Business,Debit,23924.68,-509592.94,Entertainment,Cash,Kolkata
+T0248,2025-01-31,C4804,Savings,Credit,32649.71,-476943.23,Shopping,Net Banking,Mumbai
+T0249,2025-01-19,C4052,Business,Debit,39419.24,-516362.47,Food,UPI,Hyderabad
+T0250,2025-10-18,C6489,Business,Credit,46429.9,-469932.57,Education,Net Banking,Mumbai
+T0251,2025-09-16,C2845,Business,Debit,13714.57,-483647.14,Shopping,Net Banking,Kolkata
+T0252,2025-05-12,C6523,Business,Credit,802.8,-482844.34,Bills,Card,Chennai
+T0253,2025-11-24,C9442,Business,Debit,41366.79,-524211.13,Travel,Net Banking,Kolkata
+T0254,2025-02-18,C8822,Business,Credit,49086.09,-475125.04,Bills,UPI,Hyderabad
+T0255,2025-07-16,C5374,Business,Credit,22392.1,-452732.94,Salary,UPI,Hyderabad
+T0256,2025-12-01,C2017,Savings,Debit,34669.15,-487402.09,Education,Cash,Mumbai
+T0257,2025-07-27,C5833,Business,Debit,34545.49,-521947.58,Bills,Card,Mumbai
+T0258,2025-09-02,C7121,Salary,Credit,22803.44,-499144.14,Education,Card,Mumbai
+T0259,2025-12-15,C9653,Business,Credit,26322.78,-472821.36,Travel,UPI,Delhi
+T0260,2025-10-08,C3455,Current,Credit,28677.81,-444143.55,Entertainment,Net Banking,Delhi
+T0261,2025-12-15,C9008,Savings,Credit,35874.21,-408269.34,Education,UPI,Bengaluru
+T0262,2025-03-09,C1945,Salary,Debit,22894.24,-431163.58,Salary,UPI,Bengaluru
+T0263,2025-05-11,C2196,Savings,Credit,37315.64,-393847.94,Healthcare,Cash,Kolkata
+T0264,2025-02-02,C2130,Salary,Credit,46735.68,-347112.26,Food,Cash,Bengaluru
+T0265,2025-04-03,C7887,Business,Credit,38314.8,-308797.46,Healthcare,Net Banking,Bengaluru
+T0266,2025-07-12,C9835,Current,Credit,34168.24,-274629.22,Entertainment,UPI,Mumbai
+T0267,2025-10-03,C4648,Savings,Debit,26489.24,-301118.46,Food,Cash,Bengaluru
+T0268,2025-12-11,C4762,Current,Debit,26643.49,-327761.95,Education,Cash,Mumbai
+T0269,2025-05-22,C2848,Savings,Credit,46876.78,-280885.17,Healthcare,UPI,Mumbai
+T0270,2025-04-16,C1550,Salary,Credit,5134.75,-275750.42,Food,Card,Kolkata
+T0271,2025-01-23,C9843,Current,Debit,22004.24,-297754.66,Food,Card,Chennai
+T0272,2025-05-29,C6224,Business,Credit,40807.73,-256946.93,Bills,Cash,Mumbai
+T0273,2025-12-05,C5508,Savings,Credit,20736.65,-236210.28,Shopping,Net Banking,Chennai
+T0274,2025-09-11,C7244,Business,Credit,48617.28,-187593.0,Healthcare,Net Banking,Mumbai
+T0275,2025-06-03,C9813,Salary,Debit,9275.56,-196868.56,Bills,Card,Hyderabad
+T0276,2025-12-29,C1944,Salary,Credit,40308.23,-156560.33,Healthcare,Card,Bengaluru
+T0277,2025-05-05,C2295,Salary,Debit,10246.5,-166806.83,Entertainment,UPI,Chennai
+T0278,2025-04-08,C1647,Savings,Credit,13496.23,-153310.6,Bills,Card,Bengaluru
+T0279,2025-04-17,C1251,Current,Debit,15229.08,-168539.68,Bills,UPI,Kolkata
+T0280,2025-09-03,C4350,Salary,Credit,34811.75,-133727.93,Bills,Cash,Hyderabad
+T0281,2025-07-14,C6886,Business,Debit,26729.14,-160457.07,Salary,Cash,Chennai
+T0282,2025-09-12,C8692,Business,Debit,5020.55,-165477.62,Bills,Cash,Hyderabad
+T0283,2025-07-31,C4625,Current,Credit,28169.98,-137307.64,Food,Cash,Chennai
+T0284,2025-10-27,C4214,Business,Debit,14830.1,-152137.74,Bills,Net Banking,Chennai
+T0285,2025-05-06,C6530,Business,Debit,27577.06,-179714.8,Education,Net Banking,Bengaluru
+T0286,2025-03-28,C9954,Salary,Debit,8546.36,-188261.16,Shopping,UPI,Chennai
+T0287,2025-01-18,C1794,Savings,Credit,47264.89,-140996.27,Healthcare,Card,Kolkata
+T0288,2025-04-29,C1149,Current,Credit,35387.76,-105608.51,Education,Cash,Delhi
+T0289,2025-11-13,C1257,Savings,Debit,32998.29,-138606.8,Healthcare,UPI,Delhi
+T0290,2025-09-29,C5697,Savings,Debit,26833.33,-165440.13,Healthcare,Card,Delhi
+T0291,2025-02-19,C9625,Business,Credit,12124.34,-153315.79,Entertainment,Cash,Bengaluru
+T0292,2025-02-10,C8520,Current,Debit,47968.96,-201284.75,Bills,Cash,Kolkata
+T0293,2025-02-11,C7213,Salary,Credit,4765.68,-196519.07,Education,UPI,Kolkata
+T0294,2025-01-05,C8109,Business,Credit,4226.04,-192293.03,Travel,UPI,Mumbai
+T0295,2025-04-19,C2218,Business,Debit,13627.64,-205920.67,Food,Card,Hyderabad
+T0296,2025-01-09,C7525,Savings,Credit,29393.1,-176527.57,Salary,Card,Chennai
+T0297,2025-05-04,C9856,Business,Debit,33884.04,-210411.61,Healthcare,Card,Kolkata
+T0298,2025-02-10,C8161,Current,Debit,2779.45,-213191.06,Travel,Cash,Chennai
+T0299,2025-11-11,C6347,Savings,Debit,48449.13,-261640.19,Salary,Net Banking,Bengaluru
+T0300,2025-04-27,C7150,Salary,Debit,27696.58,-289336.77,Shopping,Net Banking,Delhi
+T0301,2025-11-13,C2204,Savings,Debit,39922.95,-329259.72,Salary,Card,Bengaluru
+T0302,2025-12-31,C6188,Business,Credit,37008.8,-292250.92,Travel,UPI,Delhi
+T0303,2025-06-07,C5419,Savings,Debit,18059.88,-310310.8,Shopping,UPI,Mumbai
+T0304,2025-08-09,C9395,Salary,Debit,27893.55,-338204.35,Travel,UPI,Delhi
+T0305,2025-07-01,C6315,Salary,Credit,29886.54,-308317.81,Food,Cash,Bengaluru
+T0306,2025-07-18,C4977,Current,Credit,36269.71,-272048.1,Healthcare,Card,Mumbai
+T0307,2025-05-18,C3390,Savings,Debit,13493.5,-285541.6,Shopping,Net Banking,Hyderabad
+T0308,2025-08-04,C2260,Business,Debit,24263.14,-309804.74,Salary,Card,Kolkata
+T0309,2025-11-17,C4203,Salary,Debit,29730.94,-339535.68,Travel,Card,Hyderabad
+T0310,2025-01-04,C7224,Business,Debit,16677.64,-356213.32,Education,Cash,Bengaluru
+T0311,2025-11-30,C4290,Salary,Credit,15091.72,-341121.6,Entertainment,Card,Bengaluru
+T0312,2025-06-13,C9044,Current,Debit,36770.23,-377891.83,Entertainment,Net Banking,Hyderabad
+T0313,2025-07-21,C4273,Current,Debit,5783.0,-383674.83,Food,Net Banking,Kolkata
+T0314,2025-04-18,C2133,Salary,Debit,39904.51,-423579.34,Education,Card,Kolkata
+T0315,2025-06-05,C3525,Salary,Credit,12708.82,-410870.52,Healthcare,UPI,Bengaluru
+T0316,2025-11-03,C9755,Salary,Debit,29153.98,-440024.5,Food,Cash,Kolkata
+T0317,2025-10-02,C5067,Business,Credit,5557.53,-434466.97,Shopping,UPI,Chennai
+T0318,2025-11-27,C6432,Salary,Debit,48343.88,-482810.85,Travel,UPI,Delhi
+T0319,2025-05-13,C9499,Current,Credit,25582.74,-457228.11,Education,Cash,Bengaluru
+T0320,2025-08-26,C1402,Salary,Credit,17313.87,-439914.24,Travel,Cash,Bengaluru
+T0321,2025-02-13,C3321,Business,Credit,41582.76,-398331.48,Salary,Cash,Bengaluru
+T0322,2025-04-16,C2599,Salary,Debit,17480.18,-415811.66,Education,Cash,Delhi
+T0323,2025-06-03,C2885,Savings,Credit,40528.28,-375283.38,Entertainment,UPI,Kolkata
+T0324,2025-03-26,C3623,Business,Credit,25848.1,-349435.28,Healthcare,Net Banking,Mumbai
+T0325,2025-07-27,C8080,Salary,Credit,9400.71,-340034.57,Food,Card,Bengaluru
+T0326,2025-10-31,C4519,Current,Debit,19502.91,-359537.48,Salary,UPI,Chennai
+T0327,2025-02-22,C4228,Salary,Credit,18353.07,-341184.41,Travel,Cash,Kolkata
+T0328,2025-09-08,C7431,Savings,Debit,29888.84,-371073.25,Entertainment,Cash,Bengaluru
+T0329,2025-11-13,C5873,Savings,Credit,40705.54,-330367.71,Shopping,Cash,Delhi
+T0330,2025-05-03,C7116,Current,Debit,5935.75,-336303.46,Healthcare,Net Banking,Chennai
+T0331,2025-03-12,C8973,Current,Debit,21209.64,-357513.1,Shopping,Net Banking,Hyderabad
+T0332,2025-03-13,C8389,Savings,Credit,15797.54,-341715.56,Entertainment,UPI,Bengaluru
+T0333,2025-03-11,C9281,Salary,Credit,40779.28,-300936.28,Healthcare,Net Banking,Bengaluru
+T0334,2025-12-30,C2354,Savings,Debit,24486.11,-325422.39,Bills,Cash,Delhi
+T0335,2025-05-21,C3755,Salary,Credit,26926.67,-298495.72,Education,UPI,Chennai
+T0336,2025-02-28,C7010,Savings,Debit,38778.14,-337273.86,Education,Card,Bengaluru
+T0337,2025-02-22,C1528,Salary,Credit,14955.68,-322318.18,Salary,Cash,Delhi
+T0338,2025-08-13,C4882,Current,Credit,38804.02,-283514.16,Entertainment,Net Banking,Mumbai
+T0339,2025-11-12,C4390,Savings,Credit,39263.98,-244250.18,Entertainment,Cash,Chennai
+T0340,2025-10-03,C5794,Business,Credit,16250.32,-227999.86,Salary,UPI,Mumbai
+T0341,2025-07-30,C3078,Current,Credit,49625.06,-178374.8,Bills,Card,Kolkata
+T0342,2025-06-14,C7434,Salary,Credit,38097.53,-140277.27,Shopping,Cash,Kolkata
+T0343,2025-08-01,C2525,Salary,Debit,22654.39,-162931.66,Salary,Cash,Bengaluru
+T0344,2025-09-07,C2526,Salary,Debit,29139.58,-192071.24,Entertainment,UPI,Chennai
+T0345,2025-07-23,C4470,Salary,Credit,48409.62,-143661.62,Salary,Cash,Hyderabad
+T0346,2025-06-22,C8951,Business,Credit,28350.49,-115311.13,Food,UPI,Delhi
+T0347,2025-11-17,C3588,Salary,Debit,912.44,-116223.57,Education,UPI,Bengaluru
+T0348,2025-04-14,C5945,Current,Credit,44119.17,-72104.4,Salary,UPI,Kolkata
+T0349,2025-07-04,C3711,Savings,Debit,4212.78,-76317.18,Healthcare,Cash,Kolkata
+T0350,2025-12-25,C2494,Savings,Credit,21518.62,-54798.56,Food,Card,Bengaluru
+T0351,2025-02-09,C9510,Salary,Credit,29724.61,-25073.95,Food,UPI,Kolkata
+T0352,2025-06-25,C7919,Current,Credit,49408.93,24334.98,Education,UPI,Mumbai
+T0353,2025-07-16,C2678,Savings,Credit,36565.09,60900.07,Entertainment,Cash,Hyderabad
+T0354,2025-03-12,C3181,Current,Debit,38695.68,22204.39,Travel,UPI,Chennai
+T0355,2025-11-29,C4490,Current,Credit,22060.96,44265.35,Healthcare,Net Banking,Mumbai
+T0356,2025-02-14,C3017,Salary,Credit,7086.66,51352.01,Entertainment,Net Banking,Hyderabad
+T0357,2025-03-13,C2380,Current,Credit,13920.69,65272.7,Salary,UPI,Kolkata
+T0358,2025-06-04,C9348,Current,Credit,25935.68,91208.38,Healthcare,Cash,Kolkata
+T0359,2025-01-28,C2847,Current,Credit,24794.9,116003.28,Education,UPI,Chennai
+T0360,2025-01-07,C3162,Salary,Debit,46702.83,69300.45,Healthcare,Cash,Chennai
+T0361,2025-12-16,C2195,Savings,Credit,38160.02,107460.47,Travel,UPI,Hyderabad
+T0362,2025-04-21,C7520,Business,Credit,46136.71,153597.18,Healthcare,Net Banking,Kolkata
+T0363,2025-07-25,C9808,Current,Credit,32062.81,185659.99,Salary,UPI,Hyderabad
+T0364,2025-02-10,C3545,Business,Credit,48718.24,234378.23,Healthcare,UPI,Hyderabad
+T0365,2025-12-24,C4909,Savings,Debit,36524.92,197853.31,Bills,UPI,Bengaluru
+T0366,2025-03-01,C1901,Business,Debit,30653.61,167199.7,Shopping,UPI,Delhi
+T0367,2025-12-29,C3684,Salary,Credit,35104.83,202304.53,Entertainment,Cash,Mumbai
+T0368,2025-07-10,C5403,Savings,Credit,37513.84,239818.37,Food,Cash,Bengaluru
+T0369,2025-05-20,C2262,Salary,Credit,13221.19,253039.56,Education,Cash,Delhi
+T0370,2025-09-13,C5179,Savings,Credit,18447.62,271487.18,Travel,Card,Kolkata
+T0371,2025-09-18,C1201,Current,Credit,2297.49,273784.67,Food,Net Banking,Hyderabad
+T0372,2025-07-16,C1579,Salary,Credit,9030.15,282814.82,Bills,Cash,Mumbai
+T0373,2025-08-02,C2276,Business,Debit,13635.77,269179.05,Travel,UPI,Mumbai
+T0374,2025-04-25,C2129,Salary,Credit,47708.56,316887.61,Salary,Cash,Hyderabad
+T0375,2025-02-14,C4287,Business,Debit,497.66,316389.95,Salary,Card,Bengaluru
+T0376,2025-07-08,C4201,Current,Debit,49889.58,266500.37,Shopping,UPI,Bengaluru
+T0377,2025-01-13,C1157,Business,Credit,27123.11,293623.48,Food,Net Banking,Kolkata
+T0378,2025-06-07,C4902,Salary,Credit,10339.2,303962.68,Education,UPI,Mumbai
+T0379,2025-12-31,C4792,Salary,Debit,4742.03,299220.65,Entertainment,Net Banking,Kolkata
+T0380,2025-02-13,C7461,Savings,Credit,25320.85,324541.5,Food,Net Banking,Kolkata
+T0381,2025-03-08,C6161,Salary,Credit,14654.63,339196.13,Entertainment,Cash,Bengaluru
+T0382,2025-05-20,C4321,Current,Credit,3826.9,343023.03,Travel,Card,Delhi
+T0383,2025-03-26,C7660,Savings,Debit,23356.15,319666.88,Entertainment,Card,Bengaluru
+T0384,2025-06-07,C2964,Savings,Debit,13323.9,306342.98,Shopping,Cash,Kolkata
+T0385,2025-12-23,C6370,Current,Credit,10829.54,317172.52,Travel,Card,Hyderabad
+T0386,2025-07-22,C5262,Current,Credit,33891.45,351063.97,Food,Net Banking,Bengaluru
+T0387,2025-10-12,C2669,Current,Credit,4826.79,355890.76,Travel,UPI,Delhi
+T0388,2025-04-24,C7563,Business,Credit,9986.84,365877.6,Travel,Cash,Delhi
+T0389,2025-01-12,C8265,Current,Credit,9967.74,375845.34,Travel,Cash,Delhi
+T0390,2025-01-22,C8096,Salary,Debit,2626.82,373218.52,Education,UPI,Bengaluru
+T0391,2025-12-16,C4517,Current,Debit,8723.08,364495.44,Salary,Cash,Bengaluru
+T0392,2025-03-18,C5026,Business,Credit,30743.92,395239.36,Education,Net Banking,Chennai
+T0393,2025-09-03,C7275,Current,Credit,4477.31,399716.67,Healthcare,Card,Kolkata
+T0394,2025-09-27,C9907,Savings,Credit,31574.64,431291.31,Healthcare,Cash,Bengaluru
+T0395,2025-10-06,C9231,Business,Debit,17267.3,414024.01,Healthcare,Cash,Mumbai
+T0396,2025-01-14,C1480,Business,Debit,29896.11,384127.9,Food,Net Banking,Chennai
+T0397,2025-07-03,C2640,Current,Credit,48701.6,432829.5,Bills,Cash,Chennai
+T0398,2025-01-29,C7363,Business,Credit,28827.04,461656.54,Shopping,Card,Mumbai
+T0399,2025-10-31,C6878,Savings,Debit,40329.89,421326.65,Entertainment,Card,Chennai
+T0400,2025-04-07,C3876,Salary,Debit,27152.02,394174.63,Food,UPI,Delhi
+T0401,2025-04-30,C8831,Savings,Credit,1094.41,395269.04,Entertainment,Card,Mumbai
+T0402,2025-06-24,C6301,Savings,Credit,45947.16,441216.2,Food,Card,Chennai
+T0403,2025-12-27,C9622,Business,Credit,38740.89,479957.09,Travel,Cash,Kolkata
+T0404,2025-12-06,C6514,Business,Debit,29342.23,450614.86,Entertainment,Card,Mumbai
+T0405,2025-08-12,C3854,Business,Debit,32494.1,418120.76,Bills,Card,Bengaluru
+T0406,2025-06-07,C1029,Salary,Debit,6454.68,411666.08,Food,Card,Chennai
+T0407,2025-06-12,C2705,Salary,Credit,32018.37,443684.45,Shopping,Cash,Kolkata
+T0408,2025-02-09,C6234,Current,Credit,17405.83,461090.28,Travel,Cash,Bengaluru
+T0409,2025-01-06,C2110,Business,Debit,10563.25,450527.03,Salary,UPI,Kolkata
+T0410,2025-01-01,C7875,Current,Credit,19358.26,469885.29,Healthcare,Net Banking,Bengaluru
+T0411,2025-06-29,C8855,Current,Debit,5161.29,464724.0,Shopping,Net Banking,Delhi
+T0412,2025-01-18,C5278,Savings,Debit,1101.89,463622.11,Travel,Cash,Mumbai
+T0413,2025-07-12,C9962,Savings,Credit,36626.06,500248.17,Entertainment,Net Banking,Kolkata
+T0414,2025-01-16,C3703,Salary,Debit,47127.87,453120.3,Shopping,UPI,Delhi
+T0415,2025-06-19,C7705,Business,Credit,48722.48,501842.78,Salary,Cash,Mumbai
+T0416,2025-02-19,C9043,Current,Credit,19705.82,521548.6,Food,Cash,Delhi
+T0417,2025-08-07,C8869,Current,Credit,14798.02,536346.62,Travel,UPI,Mumbai
+T0418,2025-03-29,C8758,Savings,Debit,48855.18,487491.44,Salary,Net Banking,Bengaluru
+T0419,2025-09-08,C9914,Salary,Debit,4647.73,482843.71,Shopping,Cash,Bengaluru
+T0420,2025-07-09,C5313,Salary,Credit,22344.19,505187.9,Education,Cash,Mumbai
+T0421,2025-05-18,C2584,Savings,Credit,7641.42,512829.32,Entertainment,Net Banking,Chennai
+T0422,2025-04-27,C9561,Salary,Credit,42055.78,554885.1,Education,Card,Bengaluru
+T0423,2025-06-03,C1568,Current,Credit,19800.74,574685.84,Travel,Net Banking,Mumbai
+T0424,2025-03-27,C3067,Savings,Credit,40442.19,615128.03,Healthcare,UPI,Kolkata
+T0425,2025-08-11,C3422,Business,Credit,49863.73,664991.76,Entertainment,UPI,Delhi
+T0426,2025-07-18,C5525,Salary,Debit,27647.5,637344.26,Food,Net Banking,Delhi
+T0427,2025-08-01,C2641,Savings,Credit,7495.17,644839.43,Travel,Cash,Chennai
+T0428,2025-06-26,C8955,Salary,Debit,13280.42,631559.01,Food,Card,Hyderabad
+T0429,2025-07-26,C7581,Savings,Credit,30950.4,662509.41,Healthcare,Cash,Kolkata
+T0430,2025-05-02,C5400,Business,Credit,37312.92,699822.33,Food,Cash,Hyderabad
+T0431,2025-06-09,C2609,Current,Debit,42158.04,657664.29,Shopping,Cash,Kolkata
+T0432,2025-08-15,C7828,Savings,Debit,13544.06,644120.23,Bills,Net Banking,Mumbai
+T0433,2025-07-28,C7126,Savings,Debit,37998.72,606121.51,Shopping,UPI,Hyderabad
+T0434,2025-12-30,C9589,Savings,Debit,6868.93,599252.58,Shopping,Card,Mumbai
+T0435,2025-01-30,C1828,Business,Credit,1750.25,601002.83,Bills,Cash,Hyderabad
+T0436,2025-08-26,C3029,Savings,Debit,31806.95,569195.88,Bills,Cash,Bengaluru
+T0437,2025-11-01,C8775,Business,Debit,8961.43,560234.45,Entertainment,Card,Hyderabad
+T0438,2025-12-19,C7333,Savings,Credit,14324.96,574559.41,Shopping,Card,Mumbai
+T0439,2025-11-28,C5408,Salary,Credit,33916.99,608476.4,Food,UPI,Bengaluru
+T0440,2025-03-09,C1138,Current,Credit,30096.98,638573.38,Salary,Cash,Kolkata
+T0441,2025-12-30,C7168,Business,Debit,21247.96,617325.42,Education,Cash,Mumbai
+T0442,2025-08-27,C7506,Savings,Debit,33892.09,583433.33,Food,Cash,Chennai
+T0443,2025-11-28,C2771,Salary,Debit,14993.95,568439.38,Travel,Cash,Hyderabad
+T0444,2025-11-24,C5278,Business,Debit,43088.43,525350.95,Bills,Card,Chennai
+T0445,2025-05-04,C7620,Business,Credit,40290.95,565641.9,Shopping,UPI,Kolkata
+T0446,2025-09-12,C7857,Salary,Debit,13045.37,552596.53,Healthcare,UPI,Chennai
+T0447,2025-12-29,C4643,Salary,Credit,17224.04,569820.57,Entertainment,Cash,Mumbai
+T0448,2025-12-03,C8713,Current,Credit,14759.82,584580.39,Salary,Card,Kolkata
+T0449,2025-06-21,C4659,Business,Credit,11190.45,595770.84,Healthcare,Cash,Hyderabad
+T0450,2025-05-14,C2929,Salary,Debit,23241.66,572529.18,Food,UPI,Bengaluru
+T0451,2025-04-10,C7253,Business,Credit,43388.14,615917.32,Healthcare,UPI,Mumbai
+T0452,2025-03-12,C8496,Current,Credit,17199.23,633116.55,Entertainment,Card,Delhi
+T0453,2025-09-07,C3897,Business,Debit,31588.54,601528.01,Food,UPI,Bengaluru
+T0454,2025-05-21,C3762,Current,Credit,38083.54,639611.55,Education,UPI,Mumbai
+T0455,2025-11-11,C7609,Salary,Debit,31711.03,607900.52,Education,Net Banking,Delhi
+T0456,2025-01-20,C1230,Business,Credit,36559.89,644460.41,Bills,UPI,Kolkata
+T0457,2025-01-03,C6641,Business,Credit,11390.66,655851.07,Shopping,UPI,Bengaluru
+T0458,2025-09-15,C1749,Business,Debit,8434.31,647416.76,Salary,Net Banking,Kolkata
+T0459,2025-09-24,C3192,Business,Debit,21739.89,625676.87,Education,Cash,Mumbai
+T0460,2025-03-26,C4675,Current,Debit,1054.32,624622.55,Bills,UPI,Chennai
+T0461,2025-09-16,C1612,Salary,Credit,6245.78,630868.33,Salary,UPI,Chennai
+T0462,2025-01-25,C1323,Savings,Credit,32713.02,663581.35,Travel,Net Banking,Bengaluru
+T0463,2025-07-14,C8772,Current,Credit,27409.39,690990.74,Bills,UPI,Hyderabad
+T0464,2025-08-04,C5423,Current,Credit,33157.9,724148.64,Healthcare,UPI,Chennai
+T0465,2025-11-13,C2741,Salary,Credit,14207.07,738355.71,Bills,Card,Hyderabad
+T0466,2025-09-25,C7713,Business,Credit,17960.3,756316.01,Shopping,UPI,Chennai
+T0467,2025-09-12,C8875,Business,Credit,34441.38,790757.39,Bills,UPI,Delhi
+T0468,2025-12-10,C9095,Current,Credit,45353.31,836110.7,Travel,UPI,Kolkata
+T0469,2025-02-21,C8483,Business,Debit,32252.41,803858.29,Salary,Net Banking,Delhi
+T0470,2025-02-21,C5760,Business,Credit,43719.61,847577.9,Entertainment,Net Banking,Kolkata
+T0471,2025-03-01,C1751,Savings,Credit,42577.17,890155.07,Shopping,Card,Hyderabad
+T0472,2025-07-03,C5395,Savings,Debit,47758.95,842396.12,Entertainment,Cash,Mumbai
+T0473,2025-02-28,C8479,Business,Debit,20072.49,822323.63,Healthcare,Net Banking,Bengaluru
+T0474,2025-11-29,C1960,Current,Credit,5741.52,828065.15,Travel,Net Banking,Chennai
+T0475,2025-09-05,C7221,Business,Debit,9144.9,818920.25,Food,Card,Bengaluru
+T0476,2025-09-07,C8220,Savings,Credit,44390.94,863311.19,Travel,Cash,Kolkata
+T0477,2025-06-10,C9598,Current,Credit,35257.95,898569.14,Entertainment,UPI,Bengaluru
+T0478,2025-12-05,C7305,Current,Credit,24148.29,922717.43,Food,UPI,Kolkata
+T0479,2025-03-22,C3709,Savings,Debit,42608.37,880109.06,Education,Cash,Mumbai
+T0480,2025-06-19,C4648,Salary,Debit,2612.5,877496.56,Healthcare,Card,Delhi
+T0481,2025-08-24,C8341,Savings,Debit,40082.94,837413.62,Education,Net Banking,Hyderabad
+T0482,2025-03-02,C1291,Savings,Debit,37287.42,800126.2,Healthcare,Net Banking,Delhi
+T0483,2025-10-13,C5990,Current,Credit,41312.85,841439.05,Education,Cash,Hyderabad
+T0484,2025-01-28,C6439,Salary,Credit,42231.44,883670.49,Entertainment,Net Banking,Delhi
+T0485,2025-02-19,C6818,Business,Credit,209.63,883880.12,Entertainment,UPI,Delhi
+T0486,2025-03-26,C7704,Savings,Debit,7108.41,876771.71,Salary,Card,Mumbai
+T0487,2025-03-03,C4122,Business,Debit,10857.92,865913.79,Travel,Net Banking,Delhi
+T0488,2025-11-21,C8381,Salary,Credit,38630.04,904543.83,Shopping,Net Banking,Delhi
+T0489,2025-09-29,C8091,Salary,Credit,27705.99,932249.82,Shopping,Card,Kolkata
+T0490,2025-03-07,C6273,Salary,Credit,19431.54,951681.36,Healthcare,Card,Hyderabad
+T0491,2025-07-23,C8419,Current,Debit,48527.53,903153.83,Shopping,Net Banking,Chennai
+T0492,2025-12-25,C9975,Business,Debit,42169.41,860984.42,Bills,Card,Mumbai
+T0493,2025-11-16,C3173,Current,Debit,34361.9,826622.52,Entertainment,UPI,Hyderabad
+T0494,2025-10-15,C7839,Business,Debit,29182.03,797440.49,Healthcare,UPI,Chennai
+T0495,2025-02-24,C1869,Savings,Credit,19105.43,816545.92,Bills,Cash,Mumbai
+T0496,2025-05-27,C2016,Business,Debit,7406.78,809139.14,Bills,UPI,Hyderabad
+T0497,2025-08-20,C4675,Salary,Credit,30843.83,839982.97,Bills,Cash,Kolkata
+T0498,2025-12-07,C7349,Salary,Credit,46331.59,886314.56,Entertainment,UPI,Delhi
+T0499,2025-05-09,C8259,Current,Credit,31066.03,917380.59,Entertainment,Card,Kolkata
+T0500,2025-04-10,C2220,Current,Debit,22495.86,894884.73,Shopping,UPI,Bengaluru
+T0501,2025-01-21,C5329,Current,Debit,14027.7,880857.03,Shopping,Cash,Delhi
+T0502,2025-06-19,C3536,Savings,Debit,35513.5,845343.53,Shopping,Cash,Chennai
+T0503,2025-01-27,C6866,Savings,Debit,24578.49,820765.04,Entertainment,Card,Mumbai
+T0504,2025-09-24,C3611,Salary,Credit,39334.29,860099.33,Healthcare,UPI,Hyderabad
+T0505,2025-04-24,C6424,Business,Credit,33200.39,893299.72,Salary,Card,Chennai
+T0506,2025-09-29,C1144,Savings,Debit,49831.89,843467.83,Entertainment,Net Banking,Mumbai
+T0507,2025-11-25,C6258,Salary,Credit,47948.95,891416.78,Travel,Net Banking,Hyderabad
+T0508,2025-10-04,C9468,Business,Debit,1332.82,890083.96,Education,Net Banking,Delhi
+T0509,2025-06-01,C2349,Savings,Credit,16083.61,906167.57,Shopping,UPI,Kolkata
+T0510,2025-02-03,C4492,Salary,Credit,33549.72,939717.29,Travel,Card,Chennai
+T0511,2025-12-26,C2181,Current,Debit,32363.4,907353.89,Food,Net Banking,Kolkata
+T0512,2025-06-19,C1889,Current,Credit,4467.29,911821.18,Salary,UPI,Chennai
+T0513,2025-04-27,C8391,Salary,Debit,20440.88,891380.3,Healthcare,Cash,Delhi
+T0514,2025-07-19,C2036,Savings,Credit,26788.24,918168.54,Travel,Cash,Chennai
+T0515,2025-02-24,C5937,Savings,Debit,39365.91,878802.63,Salary,Net Banking,Bengaluru
+T0516,2025-07-22,C9740,Current,Credit,23751.99,902554.62,Shopping,Net Banking,Chennai
+T0517,2025-06-01,C7113,Savings,Credit,14973.02,917527.64,Shopping,UPI,Delhi
+T0518,2025-01-03,C2394,Business,Debit,26903.89,890623.75,Bills,Cash,Mumbai
+T0519,2025-07-31,C4617,Business,Credit,8131.62,898755.37,Bills,UPI,Mumbai
+T0520,2025-12-10,C9992,Salary,Credit,42584.25,941339.62,Travel,Cash,Kolkata
+T0521,2025-02-04,C8982,Business,Debit,5000.3,936339.32,Entertainment,Card,Kolkata
+T0522,2025-12-02,C2143,Current,Credit,5092.25,941431.57,Entertainment,Net Banking,Bengaluru
+T0523,2025-06-18,C3496,Business,Debit,34703.56,906728.01,Entertainment,Net Banking,Mumbai
+T0524,2025-01-03,C4629,Salary,Debit,12384.14,894343.87,Salary,Cash,Mumbai
+T0525,2025-12-14,C8583,Salary,Debit,43906.5,850437.37,Entertainment,Cash,Bengaluru
+T0526,2025-10-10,C2343,Business,Credit,8870.93,859308.3,Shopping,Card,Hyderabad
+T0527,2025-11-17,C1305,Savings,Credit,36398.53,895706.83,Healthcare,Card,Delhi
+T0528,2025-10-10,C9842,Salary,Debit,27219.12,868487.71,Shopping,Cash,Bengaluru
+T0529,2025-04-25,C9210,Savings,Debit,6780.67,861707.04,Healthcare,Cash,Chennai
+T0530,2025-01-06,C3717,Current,Credit,42414.29,904121.33,Education,Card,Mumbai
+T0531,2025-10-17,C8921,Business,Credit,36822.4,940943.73,Food,Card,Bengaluru
+T0532,2025-04-29,C4834,Savings,Credit,13291.42,954235.15,Bills,Cash,Bengaluru
+T0533,2025-08-29,C1653,Business,Debit,44089.44,910145.71,Travel,Cash,Kolkata
+T0534,2025-05-15,C7201,Business,Credit,18895.31,929041.02,Travel,Cash,Bengaluru
+T0535,2025-04-25,C6653,Salary,Debit,17709.61,911331.41,Education,UPI,Chennai
+T0536,2025-03-13,C2263,Business,Debit,8363.73,902967.68,Bills,Card,Mumbai
+T0537,2025-03-22,C2938,Current,Debit,30140.81,872826.87,Healthcare,Cash,Kolkata
+T0538,2025-02-28,C8848,Current,Debit,33793.95,839032.92,Shopping,Net Banking,Delhi
+T0539,2025-05-05,C3639,Current,Credit,6481.47,845514.39,Food,Card,Delhi
+T0540,2025-03-27,C9464,Salary,Debit,46130.1,799384.29,Food,Cash,Delhi
+T0541,2025-04-21,C8723,Salary,Debit,30365.64,769018.65,Shopping,Card,Bengaluru
+T0542,2025-11-04,C3979,Business,Credit,39751.34,808769.99,Shopping,Cash,Bengaluru
+T0543,2025-11-02,C7315,Current,Credit,11567.71,820337.7,Travel,UPI,Mumbai
+T0544,2025-09-25,C2577,Current,Debit,41343.06,778994.64,Education,UPI,Chennai
+T0545,2025-09-15,C3135,Savings,Credit,4750.18,783744.82,Healthcare,Net Banking,Hyderabad
+T0546,2025-01-23,C8899,Salary,Debit,11551.36,772193.46,Entertainment,UPI,Bengaluru
+T0547,2025-03-10,C4809,Savings,Debit,23909.35,748284.11,Salary,Net Banking,Hyderabad
+T0548,2025-04-07,C1116,Savings,Credit,35486.53,783770.64,Food,Net Banking,Kolkata
+T0549,2025-04-16,C2746,Current,Debit,20501.37,763269.27,Healthcare,Cash,Hyderabad
+T0550,2025-10-02,C5514,Salary,Debit,28277.04,734992.23,Bills,Net Banking,Chennai
+T0551,2025-10-13,C8925,Business,Debit,9018.11,725974.12,Salary,Cash,Kolkata
+T0552,2025-07-23,C2951,Current,Credit,42764.45,768738.57,Education,Card,Delhi
+T0553,2025-04-20,C1852,Current,Debit,39325.45,729413.12,Healthcare,UPI,Delhi
+T0554,2025-03-16,C8133,Savings,Debit,46300.5,683112.62,Travel,Cash,Mumbai
+T0555,2025-07-09,C7296,Salary,Credit,30490.54,713603.16,Salary,UPI,Mumbai
+T0556,2025-11-24,C4304,Business,Debit,22004.71,691598.45,Bills,UPI,Chennai
+T0557,2025-09-19,C1590,Business,Credit,30797.98,722396.43,Bills,UPI,Mumbai
+T0558,2025-02-14,C6785,Salary,Debit,39005.68,683390.75,Healthcare,Card,Chennai
+T0559,2025-01-08,C5661,Business,Credit,45966.95,729357.7,Entertainment,Cash,Mumbai
+T0560,2025-11-07,C7618,Savings,Credit,22792.47,752150.17,Salary,Card,Bengaluru
+T0561,2025-09-17,C9243,Business,Credit,27975.67,780125.84,Entertainment,UPI,Chennai
+T0562,2025-05-12,C7178,Salary,Debit,34740.17,745385.67,Bills,Cash,Bengaluru
+T0563,2025-12-15,C1448,Salary,Debit,44836.54,700549.13,Travel,Cash,Delhi
+T0564,2025-07-15,C4767,Business,Credit,33877.96,734427.09,Healthcare,Cash,Chennai
+T0565,2025-10-02,C5314,Current,Credit,35070.85,769497.94,Salary,UPI,Bengaluru
+T0566,2025-12-11,C3924,Salary,Debit,3893.84,765604.1,Entertainment,Cash,Mumbai
+T0567,2025-10-21,C4115,Salary,Debit,9220.94,756383.16,Bills,Card,Kolkata
+T0568,2025-05-04,C4322,Current,Debit,10418.25,745964.91,Entertainment,Card,Delhi
+T0569,2025-03-03,C9071,Savings,Credit,33823.03,779787.94,Food,Net Banking,Hyderabad
+T0570,2025-11-14,C5501,Salary,Debit,24667.78,755120.16,Shopping,Cash,Bengaluru
+T0571,2025-04-24,C7933,Salary,Credit,2801.99,757922.15,Food,Cash,Bengaluru
+T0572,2025-12-18,C2972,Salary,Credit,22914.08,780836.23,Entertainment,UPI,Delhi
+T0573,2025-12-12,C2650,Business,Credit,19033.46,799869.69,Entertainment,Cash,Mumbai
+T0574,2025-10-08,C8722,Business,Debit,11933.24,787936.45,Entertainment,Card,Bengaluru
+T0575,2025-08-06,C7099,Business,Credit,21012.74,808949.19,Healthcare,Cash,Bengaluru
+T0576,2025-04-03,C4744,Savings,Credit,48965.7,857914.89,Salary,Card,Chennai
+T0577,2025-08-10,C3450,Salary,Debit,9883.55,848031.34,Food,Card,Bengaluru
+T0578,2025-09-13,C9470,Business,Credit,49778.53,897809.87,Education,Cash,Hyderabad
+T0579,2025-10-15,C3676,Savings,Credit,19980.25,917790.12,Bills,Cash,Bengaluru
+T0580,2025-11-19,C6483,Business,Credit,22547.76,940337.88,Entertainment,Cash,Chennai
+T0581,2025-10-13,C7746,Savings,Debit,17272.6,923065.28,Entertainment,Card,Chennai
+T0582,2025-10-22,C5663,Business,Credit,48970.72,972036.0,Entertainment,Net Banking,Kolkata
+T0583,2025-08-17,C5694,Salary,Credit,19115.44,991151.44,Shopping,Card,Kolkata
+T0584,2025-06-22,C7631,Savings,Debit,31600.54,959550.9,Travel,Card,Hyderabad
+T0585,2025-04-27,C5773,Business,Debit,15912.22,943638.68,Healthcare,Cash,Bengaluru
+T0586,2025-07-05,C4012,Savings,Debit,20758.05,922880.63,Shopping,Card,Kolkata
+T0587,2025-05-09,C7505,Savings,Credit,10607.52,933488.15,Travel,UPI,Bengaluru
+T0588,2025-10-08,C7504,Savings,Credit,1415.61,934903.76,Travel,Cash,Chennai
+T0589,2025-03-21,C7387,Business,Credit,32776.15,967679.91,Bills,Card,Kolkata
+T0590,2025-05-26,C3150,Current,Debit,31361.39,936318.52,Food,UPI,Kolkata
+T0591,2025-07-02,C8654,Business,Debit,43225.63,893092.89,Education,Card,Kolkata
+T0592,2025-10-04,C8480,Salary,Credit,29582.46,922675.35,Salary,Cash,Bengaluru
+T0593,2025-10-04,C8239,Business,Credit,40254.92,962930.27,Entertainment,Net Banking,Hyderabad
+T0594,2025-03-21,C9574,Current,Debit,626.74,962303.53,Entertainment,Cash,Bengaluru
+T0595,2025-10-01,C9059,Salary,Credit,34419.72,996723.25,Salary,UPI,Bengaluru
+T0596,2025-05-30,C9981,Business,Credit,39858.69,1036581.94,Bills,Net Banking,Chennai
+T0597,2025-08-12,C7385,Salary,Debit,12569.82,1024012.12,Bills,Cash,Delhi
+T0598,2025-08-05,C5454,Business,Credit,25878.84,1049890.96,Salary,Net Banking,Mumbai
+T0599,2025-02-05,C2808,Salary,Credit,6917.54,1056808.5,Education,Cash,Kolkata
+T0600,2025-11-15,C1317,Current,Debit,9470.69,1047337.81,Food,UPI,Mumbai
+T0601,2025-02-22,C8183,Savings,Debit,13532.84,1033804.97,Bills,UPI,Mumbai
+T0602,2025-01-08,C7885,Business,Debit,10937.69,1022867.28,Education,Cash,Bengaluru
+T0603,2025-12-23,C3393,Savings,Credit,16579.41,1039446.69,Salary,Net Banking,Delhi
+T0604,2025-10-06,C5097,Salary,Debit,9162.03,1030284.66,Food,UPI,Kolkata
+T0605,2025-05-08,C8257,Current,Debit,38584.14,991700.52,Food,Card,Bengaluru
+T0606,2025-02-18,C6113,Business,Credit,23693.99,1015394.51,Shopping,UPI,Kolkata
+T0607,2025-10-09,C5895,Current,Credit,12740.31,1028134.82,Entertainment,UPI,Kolkata
+T0608,2025-04-22,C8113,Business,Credit,11874.7,1040009.52,Food,Card,Hyderabad
+T0609,2025-10-27,C4982,Savings,Credit,19850.83,1059860.35,Food,Net Banking,Kolkata
+T0610,2025-11-02,C2466,Current,Credit,18632.79,1078493.14,Shopping,Net Banking,Delhi
+T0611,2025-12-18,C1983,Savings,Debit,46549.35,1031943.79,Entertainment,Card,Kolkata
+T0612,2025-10-02,C4812,Business,Credit,6378.79,1038322.58,Entertainment,Net Banking,Kolkata
+T0613,2025-04-09,C6868,Current,Credit,34493.57,1072816.15,Salary,UPI,Bengaluru
+T0614,2025-12-28,C9892,Salary,Debit,27995.34,1044820.81,Bills,Card,Chennai
+T0615,2025-06-28,C5510,Current,Debit,36646.88,1008173.93,Travel,Card,Bengaluru
+T0616,2025-06-01,C8439,Savings,Debit,27126.14,981047.79,Healthcare,Card,Delhi
+T0617,2025-11-14,C4912,Business,Debit,38823.23,942224.56,Travel,Net Banking,Mumbai
+T0618,2025-09-26,C3525,Business,Debit,38310.13,903914.43,Entertainment,Net Banking,Kolkata
+T0619,2025-06-14,C2092,Savings,Credit,4903.19,908817.62,Shopping,Card,Delhi
+T0620,2025-04-14,C2617,Savings,Credit,24319.98,933137.6,Healthcare,Net Banking,Chennai
+T0621,2025-11-16,C4616,Savings,Debit,2549.37,930588.23,Food,Card,Kolkata
+T0622,2025-09-09,C1994,Business,Credit,23456.15,954044.38,Healthcare,Cash,Kolkata
+T0623,2025-01-30,C2153,Business,Debit,26498.14,927546.24,Travel,Card,Chennai
+T0624,2025-02-19,C9710,Salary,Credit,36286.08,963832.32,Bills,Card,Chennai
+T0625,2025-12-03,C3931,Salary,Credit,28544.38,992376.7,Travel,Cash,Kolkata
+T0626,2025-08-23,C3733,Current,Debit,44152.92,948223.78,Healthcare,Cash,Kolkata
+T0627,2025-03-22,C6163,Business,Debit,46682.65,901541.13,Entertainment,Net Banking,Kolkata
+T0628,2025-08-09,C9939,Current,Debit,30459.83,871081.3,Healthcare,Cash,Hyderabad
+T0629,2025-08-20,C1003,Savings,Debit,47995.24,823086.06,Salary,UPI,Chennai
+T0630,2025-03-11,C4635,Current,Debit,427.78,822658.28,Entertainment,UPI,Kolkata
+T0631,2025-05-22,C8542,Business,Credit,4804.93,827463.21,Shopping,Card,Hyderabad
+T0632,2025-07-07,C5920,Savings,Credit,11726.41,839189.62,Healthcare,Card,Kolkata
+T0633,2025-02-09,C3832,Salary,Debit,39665.92,799523.7,Travel,Cash,Delhi
+T0634,2025-10-23,C1916,Business,Debit,4016.02,795507.68,Entertainment,Net Banking,Bengaluru
+T0635,2025-03-03,C1187,Salary,Credit,37409.16,832916.84,Food,Cash,Chennai
+T0636,2025-01-22,C3450,Business,Debit,27042.49,805874.35,Bills,Card,Delhi
+T0637,2025-12-11,C9269,Savings,Debit,48554.91,757319.44,Bills,Net Banking,Hyderabad
+T0638,2025-07-21,C2352,Salary,Credit,6696.23,764015.67,Food,Net Banking,Hyderabad
+T0639,2025-02-13,C3136,Current,Debit,25140.97,738874.7,Education,Card,Bengaluru
+T0640,2025-07-22,C9589,Current,Credit,28102.26,766976.96,Bills,UPI,Hyderabad
+T0641,2025-08-09,C2467,Savings,Debit,34268.42,732708.54,Healthcare,Net Banking,Hyderabad
+T0642,2025-06-28,C1396,Business,Credit,16104.84,748813.38,Shopping,Cash,Chennai
+T0643,2025-08-15,C4825,Current,Credit,22079.12,770892.5,Entertainment,Card,Kolkata
+T0644,2025-02-13,C4982,Current,Credit,37005.12,807897.62,Salary,UPI,Hyderabad
+T0645,2025-12-22,C8719,Savings,Credit,15325.39,823223.01,Entertainment,Card,Kolkata
+T0646,2025-10-03,C9573,Business,Credit,10269.69,833492.7,Education,Card,Kolkata
+T0647,2025-12-24,C9631,Savings,Credit,18892.67,852385.37,Salary,Card,Delhi
+T0648,2025-05-26,C5444,Savings,Credit,39480.51,891865.88,Education,UPI,Delhi
+T0649,2025-07-18,C6901,Savings,Debit,33182.78,858683.1,Food,Cash,Kolkata
+T0650,2025-07-17,C9331,Savings,Credit,48991.66,907674.76,Entertainment,Net Banking,Chennai
+T0651,2025-09-30,C9202,Salary,Credit,9402.23,917076.99,Food,UPI,Mumbai
+T0652,2025-09-29,C7445,Current,Debit,16745.12,900331.87,Food,Cash,Kolkata
+T0653,2025-06-30,C4869,Business,Debit,31299.03,869032.84,Food,Cash,Bengaluru
+T0654,2025-01-16,C6599,Salary,Debit,11356.58,857676.26,Shopping,UPI,Kolkata
+T0655,2025-07-15,C3502,Salary,Credit,20924.93,878601.19,Salary,Cash,Bengaluru
+T0656,2025-10-05,C3270,Current,Credit,10417.19,889018.38,Shopping,Cash,Kolkata
+T0657,2025-12-28,C3378,Current,Credit,21560.21,910578.59,Entertainment,UPI,Chennai
+T0658,2025-09-30,C3384,Savings,Credit,9288.35,919866.94,Entertainment,Net Banking,Bengaluru
+T0659,2025-06-05,C5485,Current,Debit,37305.93,882561.01,Bills,UPI,Mumbai
+T0660,2025-04-05,C5372,Current,Credit,38146.13,920707.14,Bills,Card,Kolkata
+T0661,2025-01-14,C8808,Current,Debit,4065.82,916641.32,Education,Cash,Mumbai
+T0662,2025-07-18,C3683,Current,Debit,23744.96,892896.36,Bills,UPI,Bengaluru
+T0663,2025-01-08,C4646,Current,Debit,47514.88,845381.48,Bills,UPI,Mumbai
+T0664,2025-08-13,C8496,Current,Debit,34424.35,810957.13,Healthcare,Net Banking,Delhi
+T0665,2025-11-08,C7457,Savings,Debit,36038.03,774919.1,Travel,Net Banking,Bengaluru
+T0666,2025-01-22,C7481,Savings,Credit,25983.26,800902.36,Healthcare,UPI,Mumbai
+T0667,2025-05-30,C5989,Business,Debit,19962.19,780940.17,Education,Card,Bengaluru
+T0668,2025-05-31,C3330,Salary,Credit,34528.65,815468.82,Education,UPI,Kolkata
+T0669,2025-09-14,C9952,Current,Credit,9070.59,824539.41,Healthcare,Net Banking,Hyderabad
+T0670,2025-08-19,C4308,Salary,Credit,9026.04,833565.45,Travel,Cash,Hyderabad
+T0671,2025-12-21,C3024,Savings,Credit,35946.9,869512.35,Travel,Net Banking,Kolkata
+T0672,2025-07-05,C7292,Current,Credit,26238.48,895750.83,Healthcare,Net Banking,Delhi
+T0673,2025-03-29,C3459,Current,Debit,28318.03,867432.8,Shopping,Card,Kolkata
+T0674,2025-01-27,C8311,Business,Debit,15472.3,851960.5,Shopping,UPI,Mumbai
+T0675,2025-04-14,C5146,Savings,Credit,31165.76,883126.26,Education,Net Banking,Bengaluru
+T0676,2025-10-06,C9084,Current,Credit,30438.4,913564.66,Bills,Net Banking,Bengaluru
+T0677,2025-07-29,C1107,Current,Debit,4062.31,909502.35,Salary,Card,Delhi
+T0678,2025-04-05,C6718,Savings,Credit,2847.69,912350.04,Shopping,UPI,Kolkata
+T0679,2025-10-23,C2436,Savings,Debit,16622.44,895727.6,Travel,Net Banking,Mumbai
+T0680,2025-03-24,C3906,Salary,Debit,30593.38,865134.22,Entertainment,UPI,Delhi
+T0681,2025-06-03,C7208,Savings,Debit,18491.61,846642.61,Healthcare,UPI,Hyderabad
+T0682,2025-08-30,C5496,Business,Credit,6188.96,852831.57,Healthcare,Card,Kolkata
+T0683,2025-04-18,C9666,Savings,Credit,5554.18,858385.75,Education,Cash,Bengaluru
+T0684,2025-11-08,C6797,Current,Debit,13057.04,845328.71,Education,Net Banking,Bengaluru
+T0685,2025-04-03,C4171,Savings,Credit,35458.49,880787.2,Travel,UPI,Bengaluru
+T0686,2025-11-17,C4396,Salary,Credit,36899.67,917686.87,Healthcare,UPI,Hyderabad
+T0687,2025-06-29,C4296,Business,Credit,663.73,918350.6,Salary,UPI,Hyderabad
+T0688,2025-06-03,C2865,Business,Debit,38374.93,879975.67,Entertainment,Net Banking,Kolkata
+T0689,2025-10-19,C4178,Business,Credit,41618.93,921594.6,Entertainment,Net Banking,Bengaluru
+T0690,2025-01-19,C8546,Business,Credit,24126.63,945721.23,Education,Net Banking,Kolkata
+T0691,2025-01-29,C6169,Savings,Debit,28290.64,917430.59,Bills,Cash,Hyderabad
+T0692,2025-02-03,C1510,Business,Credit,14094.96,931525.55,Healthcare,Card,Chennai
+T0693,2025-11-07,C2914,Business,Debit,9450.21,922075.34,Entertainment,UPI,Hyderabad
+T0694,2025-07-31,C4893,Business,Credit,24903.02,946978.36,Education,Cash,Mumbai
+T0695,2025-09-26,C7131,Savings,Debit,8833.14,938145.22,Bills,UPI,Bengaluru
+T0696,2025-09-17,C9192,Current,Credit,39971.36,978116.58,Bills,Cash,Bengaluru
+T0697,2025-09-26,C3347,Savings,Debit,38799.11,939317.47,Shopping,Card,Kolkata
+T0698,2025-01-19,C9558,Savings,Debit,19440.65,919876.82,Food,Cash,Delhi
+T0699,2025-12-18,C1755,Savings,Credit,16731.16,936607.98,Salary,UPI,Chennai
+T0700,2025-06-09,C4154,Business,Credit,16111.93,952719.91,Salary,Cash,Bengaluru
+T0701,2025-12-10,C3580,Business,Credit,13705.44,966425.35,Travel,UPI,Chennai
+T0702,2025-10-14,C6739,Business,Credit,10408.21,976833.56,Salary,Card,Kolkata
+T0703,2025-05-26,C6101,Business,Credit,8646.62,985480.18,Education,UPI,Mumbai
+T0704,2025-01-15,C1826,Savings,Debit,45174.29,940305.89,Healthcare,UPI,Delhi
+T0705,2025-08-07,C8304,Business,Debit,9031.25,931274.64,Salary,Cash,Mumbai
+T0706,2025-12-10,C8629,Current,Credit,48686.73,979961.37,Travel,Net Banking,Delhi
+T0707,2025-08-22,C8625,Salary,Debit,34255.45,945705.92,Bills,Card,Mumbai
+T0708,2025-11-12,C7423,Current,Debit,45651.79,900054.13,Entertainment,Cash,Bengaluru
+T0709,2025-09-07,C2849,Business,Credit,3361.72,903415.85,Education,Net Banking,Mumbai
+T0710,2025-05-25,C3087,Savings,Debit,30261.57,873154.28,Healthcare,UPI,Hyderabad
+T0711,2025-10-12,C9728,Salary,Credit,39642.3,912796.58,Healthcare,Net Banking,Mumbai
+T0712,2025-11-14,C8903,Salary,Credit,27442.66,940239.24,Travel,Cash,Mumbai
+T0713,2025-12-22,C8132,Business,Debit,39237.27,901001.97,Bills,Card,Kolkata
+T0714,2025-12-09,C8972,Savings,Credit,36994.42,937996.39,Education,Cash,Chennai
+T0715,2025-02-19,C7648,Savings,Debit,8891.08,929105.31,Travel,Net Banking,Hyderabad
+T0716,2025-09-11,C3276,Savings,Credit,4617.6,933722.91,Shopping,Card,Bengaluru
+T0717,2025-09-30,C8326,Current,Debit,19560.13,914162.78,Bills,Cash,Hyderabad
+T0718,2025-10-19,C8122,Business,Debit,45933.23,868229.55,Travel,UPI,Chennai
+T0719,2025-09-19,C5819,Savings,Debit,42397.07,825832.48,Entertainment,UPI,Delhi
+T0720,2025-12-27,C5623,Savings,Debit,5573.95,820258.53,Bills,Net Banking,Kolkata
+T0721,2025-10-30,C7271,Salary,Debit,31298.19,788960.34,Healthcare,Net Banking,Chennai
+T0722,2025-04-19,C4083,Salary,Credit,23796.08,812756.42,Entertainment,Net Banking,Mumbai
+T0723,2025-05-28,C2175,Savings,Credit,6800.44,819556.86,Shopping,Net Banking,Kolkata
+T0724,2025-08-12,C7813,Salary,Credit,4324.71,823881.57,Healthcare,Card,Bengaluru
+T0725,2025-09-18,C8373,Salary,Debit,27647.3,796234.27,Entertainment,Card,Mumbai
+T0726,2025-08-06,C4878,Business,Credit,28939.13,825173.4,Healthcare,Cash,Delhi
+T0727,2025-01-20,C2854,Salary,Debit,35273.64,789899.76,Travel,Card,Kolkata
+T0728,2025-09-27,C2281,Savings,Debit,23300.32,766599.44,Bills,Net Banking,Kolkata
+T0729,2025-12-06,C9834,Business,Credit,34235.29,800834.73,Food,Cash,Chennai
+T0730,2025-01-06,C8687,Business,Debit,22756.34,778078.39,Healthcare,Cash,Hyderabad
+T0731,2025-05-29,C5981,Business,Credit,1862.78,779941.17,Food,Net Banking,Chennai
+T0732,2025-03-28,C5780,Savings,Credit,32850.36,812791.53,Salary,Net Banking,Delhi
+T0733,2025-03-06,C5552,Business,Credit,42587.12,855378.65,Shopping,Cash,Hyderabad
+T0734,2025-05-12,C3860,Current,Credit,37097.32,892475.97,Education,Cash,Mumbai
+T0735,2025-05-14,C9640,Savings,Credit,24297.43,916773.4,Entertainment,UPI,Mumbai
+T0736,2025-11-01,C7765,Salary,Credit,41896.95,958670.35,Bills,Net Banking,Kolkata
+T0737,2025-11-23,C6653,Savings,Credit,10621.75,969292.1,Salary,UPI,Delhi
+T0738,2025-03-27,C5937,Salary,Debit,19997.37,949294.73,Bills,Net Banking,Kolkata
+T0739,2025-12-28,C3378,Salary,Debit,23782.02,925512.71,Food,Cash,Bengaluru
+T0740,2025-07-15,C1672,Savings,Debit,48091.96,877420.75,Entertainment,Net Banking,Chennai
+T0741,2025-11-30,C5375,Savings,Debit,16814.87,860605.88,Salary,Net Banking,Bengaluru
+T0742,2025-12-12,C4193,Business,Credit,36742.24,897348.12,Shopping,Cash,Chennai
+T0743,2025-01-06,C1195,Salary,Credit,41601.31,938949.43,Travel,UPI,Kolkata
+T0744,2025-08-17,C5641,Business,Debit,11048.87,927900.56,Bills,UPI,Delhi
+T0745,2025-11-14,C4552,Savings,Credit,2938.41,930838.97,Travel,UPI,Chennai
+T0746,2025-03-08,C4027,Savings,Debit,32854.09,897984.88,Shopping,Cash,Hyderabad
+T0747,2025-08-28,C5528,Salary,Credit,31975.15,929960.03,Entertainment,Cash,Mumbai
+T0748,2025-02-07,C7271,Salary,Debit,38877.59,891082.44,Entertainment,UPI,Hyderabad
+T0749,2025-05-16,C9056,Current,Credit,22084.68,913167.12,Healthcare,Card,Kolkata
+T0750,2025-09-09,C8065,Current,Credit,7279.24,920446.36,Travel,Net Banking,Kolkata
+T0751,2025-05-13,C2153,Business,Credit,1839.56,922285.92,Education,UPI,Bengaluru
+T0752,2025-03-18,C7397,Business,Credit,46651.4,968937.32,Shopping,Cash,Bengaluru
+T0753,2025-10-22,C9039,Salary,Credit,25817.61,994754.93,Healthcare,Net Banking,Kolkata
+T0754,2025-02-05,C8898,Savings,Credit,265.04,995019.97,Entertainment,Cash,Kolkata
+T0755,2025-06-05,C2485,Business,Debit,2854.21,992165.76,Entertainment,UPI,Bengaluru
+T0756,2025-05-29,C1644,Salary,Credit,8913.25,1001079.01,Bills,Cash,Kolkata
+T0757,2025-07-19,C6886,Salary,Credit,31567.79,1032646.8,Travel,Net Banking,Kolkata
+T0758,2025-04-08,C1415,Current,Credit,1881.34,1034528.14,Education,Net Banking,Delhi
+T0759,2025-10-04,C8361,Savings,Debit,25034.24,1009493.9,Food,Cash,Delhi
+T0760,2025-06-22,C4468,Salary,Credit,20334.84,1029828.74,Shopping,Card,Delhi
+T0761,2025-01-19,C1312,Salary,Credit,24495.85,1054324.59,Food,Card,Kolkata
+T0762,2025-11-29,C1818,Business,Credit,816.82,1055141.41,Travel,Net Banking,Chennai
+T0763,2025-03-29,C2742,Savings,Credit,40908.23,1096049.64,Education,Card,Delhi
+T0764,2025-04-14,C7586,Business,Debit,16933.42,1079116.22,Travel,Card,Hyderabad
+T0765,2025-04-20,C6496,Savings,Credit,29694.95,1108811.17,Travel,Cash,Mumbai
+T0766,2025-08-01,C3703,Salary,Credit,34845.16,1143656.33,Bills,UPI,Mumbai
+T0767,2025-02-21,C1256,Salary,Debit,38905.32,1104751.01,Travel,UPI,Delhi
+T0768,2025-04-02,C5648,Salary,Credit,35366.39,1140117.4,Education,Card,Mumbai
+T0769,2025-03-15,C7750,Current,Debit,26202.03,1113915.37,Shopping,UPI,Chennai
+T0770,2025-04-03,C2442,Business,Debit,30641.29,1083274.08,Entertainment,Net Banking,Delhi
+T0771,2025-10-13,C9686,Savings,Credit,9675.95,1092950.03,Entertainment,Card,Bengaluru
+T0772,2025-11-17,C4173,Savings,Credit,13893.69,1106843.72,Shopping,Net Banking,Bengaluru
+T0773,2025-04-01,C1706,Savings,Credit,33540.12,1140383.84,Entertainment,Cash,Mumbai
+T0774,2025-08-11,C8424,Savings,Debit,16781.3,1123602.54,Travel,UPI,Chennai
+T0775,2025-04-01,C8947,Savings,Credit,39296.05,1162898.59,Travel,Card,Kolkata
+T0776,2025-08-16,C6336,Current,Debit,21011.41,1141887.18,Travel,Cash,Mumbai
+T0777,2025-02-20,C4276,Salary,Credit,36913.62,1178800.8,Bills,UPI,Bengaluru
+T0778,2025-10-27,C8141,Current,Debit,2811.53,1175989.27,Bills,Net Banking,Mumbai
+T0779,2025-07-18,C4181,Business,Debit,6906.59,1169082.68,Salary,Card,Hyderabad
+T0780,2025-03-07,C1977,Business,Credit,34641.31,1203723.99,Shopping,UPI,Bengaluru
+T0781,2025-08-23,C6629,Current,Debit,8642.95,1195081.04,Salary,Card,Kolkata
+T0782,2025-11-10,C4763,Savings,Credit,28948.26,1224029.3,Healthcare,Net Banking,Mumbai
+T0783,2025-10-30,C5573,Savings,Debit,41865.75,1182163.55,Healthcare,Card,Mumbai
+T0784,2025-06-17,C3440,Savings,Debit,29015.4,1153148.15,Healthcare,UPI,Delhi
+T0785,2025-08-29,C7460,Salary,Credit,21342.31,1174490.46,Travel,Net Banking,Bengaluru
+T0786,2025-05-04,C1203,Salary,Credit,27968.5,1202458.96,Bills,Card,Hyderabad
+T0787,2025-06-01,C2486,Savings,Credit,32417.25,1234876.21,Education,Cash,Mumbai
+T0788,2025-12-27,C1399,Salary,Debit,42910.31,1191965.9,Education,Card,Kolkata
+T0789,2025-07-27,C7068,Salary,Credit,39513.95,1231479.85,Food,UPI,Bengaluru
+T0790,2025-12-20,C5859,Salary,Debit,26592.92,1204886.93,Salary,Card,Kolkata
+T0791,2025-02-11,C1898,Business,Debit,36814.46,1168072.47,Food,UPI,Bengaluru
+T0792,2025-07-07,C6989,Business,Debit,30994.76,1137077.71,Shopping,UPI,Chennai
+T0793,2025-12-30,C6487,Current,Credit,7006.45,1144084.16,Travel,Net Banking,Kolkata
+T0794,2025-10-25,C4693,Business,Credit,37683.36,1181767.52,Entertainment,Cash,Chennai
+T0795,2025-12-15,C2038,Business,Debit,13929.55,1167837.97,Entertainment,Net Banking,Bengaluru
+T0796,2025-09-14,C9714,Business,Credit,23561.18,1191399.15,Education,Cash,Kolkata
+T0797,2025-12-21,C8501,Savings,Credit,9498.84,1200897.99,Travel,Net Banking,Mumbai
+T0798,2025-05-28,C5521,Savings,Credit,5557.31,1206455.3,Shopping,Net Banking,Mumbai
+T0799,2025-04-15,C9870,Current,Credit,14729.16,1221184.46,Education,Cash,Bengaluru
+T0800,2025-08-16,C2031,Savings,Credit,14646.69,1235831.15,Bills,Cash,Bengaluru
+T0801,2025-10-24,C6346,Salary,Debit,32822.45,1203008.7,Education,Net Banking,Hyderabad
+T0802,2025-10-18,C6021,Current,Credit,44924.27,1247932.97,Salary,Card,Bengaluru
+T0803,2025-07-10,C1775,Current,Debit,38510.51,1209422.46,Entertainment,Cash,Bengaluru
+T0804,2025-03-27,C5673,Current,Credit,35619.43,1245041.89,Shopping,Card,Mumbai
+T0805,2025-05-02,C6187,Current,Credit,2153.46,1247195.35,Education,Cash,Hyderabad
+T0806,2025-04-05,C1568,Business,Credit,28168.11,1275363.46,Entertainment,Card,Hyderabad
+T0807,2025-08-18,C2990,Savings,Credit,26728.78,1302092.24,Healthcare,Net Banking,Mumbai
+T0808,2025-08-23,C9948,Business,Debit,7887.06,1294205.18,Salary,Net Banking,Hyderabad
+T0809,2025-10-21,C8243,Business,Credit,39998.85,1334204.03,Travel,Net Banking,Delhi
+T0810,2025-03-13,C7580,Current,Credit,15473.3,1349677.33,Education,Cash,Delhi
+T0811,2025-06-17,C4197,Current,Credit,30446.75,1380124.08,Salary,Card,Delhi
+T0812,2025-02-12,C2431,Salary,Debit,33885.46,1346238.62,Bills,Net Banking,Hyderabad
+T0813,2025-11-05,C6915,Salary,Credit,45431.5,1391670.12,Shopping,Net Banking,Hyderabad
+T0814,2025-07-17,C6651,Business,Debit,708.32,1390961.8,Salary,Net Banking,Chennai
+T0815,2025-02-14,C8278,Salary,Credit,36419.88,1427381.68,Education,Cash,Mumbai
+T0816,2025-08-06,C2410,Current,Debit,7064.43,1420317.25,Bills,Cash,Bengaluru
+T0817,2025-09-26,C7156,Savings,Debit,3399.18,1416918.07,Food,Net Banking,Kolkata
+T0818,2025-05-20,C8571,Current,Debit,8827.16,1408090.91,Bills,Card,Bengaluru
+T0819,2025-05-29,C5947,Business,Debit,2207.42,1405883.49,Education,Net Banking,Mumbai
+T0820,2025-01-14,C5917,Salary,Credit,7785.8,1413669.29,Travel,Cash,Bengaluru
+T0821,2025-04-02,C5009,Savings,Debit,45348.98,1368320.31,Travel,Cash,Bengaluru
+T0822,2025-02-04,C8144,Business,Debit,29095.18,1339225.13,Education,UPI,Hyderabad
+T0823,2025-09-20,C3668,Savings,Credit,42279.48,1381504.61,Shopping,Cash,Bengaluru
+T0824,2025-12-21,C1866,Business,Credit,17933.53,1399438.14,Entertainment,Net Banking,Kolkata
+T0825,2025-07-02,C9677,Savings,Credit,14563.82,1414001.96,Bills,Card,Delhi
+T0826,2025-11-03,C6180,Business,Credit,27231.25,1441233.21,Salary,Cash,Delhi
+T0827,2025-10-01,C1211,Current,Debit,41183.41,1400049.8,Salary,Cash,Bengaluru
+T0828,2025-07-30,C3671,Savings,Debit,46053.28,1353996.52,Bills,Card,Chennai
+T0829,2025-04-24,C9612,Savings,Credit,39775.83,1393772.35,Healthcare,Net Banking,Delhi
+T0830,2025-03-01,C8856,Business,Credit,46178.15,1439950.5,Salary,Cash,Mumbai
+T0831,2025-08-15,C5991,Savings,Debit,8693.14,1431257.36,Travel,Card,Mumbai
+T0832,2025-12-22,C6036,Current,Credit,34433.55,1465690.91,Bills,Card,Delhi
+T0833,2025-08-06,C8934,Salary,Credit,3978.99,1469669.9,Food,Card,Delhi
+T0834,2025-01-17,C5145,Savings,Credit,23507.21,1493177.11,Travel,Cash,Kolkata
+T0835,2025-01-06,C4365,Current,Credit,39140.3,1532317.41,Shopping,Cash,Delhi
+T0836,2025-02-16,C5544,Business,Credit,42308.49,1574625.9,Entertainment,Card,Chennai
+T0837,2025-11-10,C2119,Savings,Credit,25294.97,1599920.87,Food,Card,Kolkata
+T0838,2025-04-09,C9800,Savings,Debit,8671.5,1591249.37,Travel,Card,Chennai
+T0839,2025-12-29,C4033,Salary,Debit,18386.5,1572862.87,Travel,Card,Hyderabad
+T0840,2025-07-14,C4728,Salary,Debit,10792.27,1562070.6,Travel,Cash,Delhi
+T0841,2025-08-27,C9123,Business,Credit,26034.41,1588105.01,Salary,UPI,Delhi
+T0842,2025-06-17,C5646,Salary,Debit,5874.56,1582230.45,Salary,Net Banking,Mumbai
+T0843,2025-10-11,C8011,Current,Debit,14600.41,1567630.04,Travel,Net Banking,Kolkata
+T0844,2025-07-08,C9055,Savings,Credit,738.01,1568368.05,Healthcare,Net Banking,Chennai
+T0845,2025-12-04,C7468,Salary,Credit,6048.97,1574417.02,Travel,Card,Delhi
+T0846,2025-07-06,C7623,Savings,Credit,16997.72,1591414.74,Bills,Net Banking,Kolkata
+T0847,2025-09-13,C5472,Salary,Debit,38264.37,1553150.37,Entertainment,Net Banking,Kolkata
+T0848,2025-11-05,C9379,Business,Debit,49377.41,1503772.96,Shopping,Net Banking,Delhi
+T0849,2025-03-04,C4781,Current,Debit,24518.13,1479254.83,Food,UPI,Kolkata
+T0850,2025-01-28,C1438,Current,Credit,24956.93,1504211.76,Healthcare,Cash,Mumbai
+T0851,2025-06-05,C9518,Salary,Credit,38032.56,1542244.32,Education,Card,Hyderabad
+T0852,2025-12-05,C5287,Business,Debit,24563.49,1517680.83,Food,UPI,Bengaluru
+T0853,2025-03-02,C7165,Salary,Debit,22560.76,1495120.07,Education,UPI,Delhi
+T0854,2025-04-01,C3689,Salary,Debit,44246.54,1450873.53,Healthcare,Card,Hyderabad
+T0855,2025-07-19,C9037,Salary,Debit,38224.16,1412649.37,Education,Card,Chennai
+T0856,2025-01-29,C7189,Business,Debit,13243.21,1399406.16,Salary,Cash,Delhi
+T0857,2025-01-15,C7003,Business,Credit,6497.08,1405903.24,Food,Cash,Bengaluru
+T0858,2025-02-19,C6855,Salary,Debit,17322.64,1388580.6,Entertainment,UPI,Kolkata
+T0859,2025-05-06,C6113,Savings,Credit,11807.64,1400388.24,Travel,Cash,Delhi
+T0860,2025-06-22,C6343,Savings,Credit,1083.63,1401471.87,Education,Net Banking,Chennai
+T0861,2025-09-21,C8695,Savings,Debit,13404.28,1388067.59,Entertainment,Net Banking,Chennai
+T0862,2025-07-19,C9001,Savings,Debit,28669.68,1359397.91,Bills,Cash,Bengaluru
+T0863,2025-09-15,C5907,Business,Debit,8414.7,1350983.21,Healthcare,Card,Bengaluru
+T0864,2025-11-22,C9779,Current,Credit,42034.99,1393018.2,Salary,Cash,Delhi
+T0865,2025-06-02,C2506,Savings,Debit,40249.69,1352768.51,Entertainment,Cash,Delhi
+T0866,2025-10-18,C6690,Savings,Debit,21412.58,1331355.93,Salary,Cash,Bengaluru
+T0867,2025-12-06,C7591,Business,Debit,10083.84,1321272.09,Education,Card,Delhi
+T0868,2025-11-18,C4489,Salary,Credit,28884.48,1350156.57,Salary,Net Banking,Chennai
+T0869,2025-11-17,C6968,Salary,Credit,26161.25,1376317.82,Shopping,Card,Mumbai
+T0870,2025-12-17,C7721,Business,Debit,42221.69,1334096.13,Travel,Card,Bengaluru
+T0871,2025-05-17,C5201,Current,Debit,32337.53,1301758.6,Healthcare,Card,Delhi
+T0872,2025-03-18,C6087,Salary,Credit,1482.44,1303241.04,Education,Net Banking,Bengaluru
+T0873,2025-11-28,C5468,Current,Credit,10179.33,1313420.37,Food,Cash,Hyderabad
+T0874,2025-12-04,C1691,Salary,Credit,32250.26,1345670.63,Food,UPI,Delhi
+T0875,2025-06-10,C7668,Business,Debit,43371.87,1302298.76,Travel,Net Banking,Kolkata
+T0876,2025-03-13,C9196,Savings,Credit,5685.42,1307984.18,Salary,Net Banking,Delhi
+T0877,2025-05-02,C6134,Business,Credit,38682.23,1346666.41,Healthcare,Card,Bengaluru
+T0878,2025-04-22,C4507,Business,Credit,5430.02,1352096.43,Education,Net Banking,Hyderabad
+T0879,2025-10-29,C7139,Savings,Credit,24568.89,1376665.32,Entertainment,Net Banking,Bengaluru
+T0880,2025-12-16,C3374,Business,Credit,48169.44,1424834.76,Education,Cash,Hyderabad
+T0881,2025-01-11,C1895,Current,Credit,42089.5,1466924.26,Salary,Net Banking,Hyderabad
+T0882,2025-11-24,C2999,Current,Debit,45167.54,1421756.72,Education,Net Banking,Delhi
+T0883,2025-07-21,C4857,Business,Debit,15114.32,1406642.4,Bills,Card,Bengaluru
+T0884,2025-11-20,C7656,Savings,Debit,43985.42,1362656.98,Salary,UPI,Bengaluru
+T0885,2025-08-30,C6451,Salary,Debit,46332.21,1316324.77,Travel,Card,Kolkata
+T0886,2025-05-14,C9973,Business,Credit,17657.63,1333982.4,Education,UPI,Delhi
+T0887,2025-11-25,C3229,Savings,Credit,31544.8,1365527.2,Healthcare,Card,Kolkata
+T0888,2025-06-06,C2815,Current,Debit,28832.89,1336694.31,Bills,Card,Chennai
+T0889,2025-12-18,C6233,Salary,Debit,39652.85,1297041.46,Education,Card,Hyderabad
+T0890,2025-03-30,C4254,Savings,Debit,39996.48,1257044.98,Healthcare,Cash,Mumbai
+T0891,2025-07-21,C4677,Savings,Debit,47243.38,1209801.6,Food,Card,Delhi
+T0892,2025-08-25,C3764,Savings,Credit,13162.98,1222964.58,Healthcare,Net Banking,Chennai
+T0893,2025-05-14,C7028,Current,Credit,4544.16,1227508.74,Travel,UPI,Kolkata
+T0894,2025-09-27,C8433,Salary,Debit,38690.63,1188818.11,Travel,Card,Kolkata
+T0895,2025-04-15,C5361,Business,Credit,47308.01,1236126.12,Education,Net Banking,Mumbai
+T0896,2025-08-09,C5636,Current,Credit,30044.13,1266170.25,Healthcare,Card,Bengaluru
+T0897,2025-03-16,C5289,Current,Credit,14580.63,1280750.88,Education,Card,Hyderabad
+T0898,2025-10-26,C8682,Current,Debit,4378.36,1276372.52,Entertainment,Net Banking,Kolkata
+T0899,2025-04-19,C5198,Savings,Debit,35451.81,1240920.71,Travel,UPI,Delhi
+T0900,2025-06-20,C6804,Savings,Credit,23599.53,1264520.24,Food,Cash,Chennai
+T0901,2025-11-14,C7466,Business,Debit,15195.12,1249325.12,Shopping,UPI,Chennai
+T0902,2025-04-02,C9074,Business,Debit,8576.34,1240748.78,Education,Card,Delhi
+T0903,2025-06-12,C2914,Business,Debit,7175.61,1233573.17,Food,Card,Bengaluru
+T0904,2025-05-24,C5635,Business,Debit,46319.23,1187253.94,Salary,Cash,Bengaluru
+T0905,2025-03-26,C9049,Current,Debit,36869.77,1150384.17,Education,UPI,Mumbai
+T0906,2025-03-18,C1587,Salary,Credit,11570.04,1161954.21,Salary,Card,Kolkata
+T0907,2025-08-28,C9108,Savings,Debit,5889.6,1156064.61,Education,Cash,Kolkata
+T0908,2025-10-15,C2843,Current,Debit,22942.21,1133122.4,Travel,Cash,Delhi
+T0909,2025-04-15,C3757,Business,Debit,9114.68,1124007.72,Bills,UPI,Chennai
+T0910,2025-10-20,C2258,Current,Credit,20879.31,1144887.03,Education,UPI,Hyderabad
+T0911,2025-01-14,C2998,Salary,Debit,34097.49,1110789.54,Entertainment,UPI,Hyderabad
+T0912,2025-03-20,C8861,Salary,Credit,4145.06,1114934.6,Salary,UPI,Hyderabad
+T0913,2025-01-23,C3118,Current,Debit,16313.28,1098621.32,Food,Cash,Hyderabad
+T0914,2025-01-29,C7248,Savings,Credit,27403.1,1126024.42,Healthcare,Cash,Mumbai
+T0915,2025-05-03,C4411,Current,Debit,4550.5,1121473.92,Healthcare,Net Banking,Hyderabad
+T0916,2025-11-28,C9042,Salary,Credit,6118.04,1127591.96,Salary,Card,Hyderabad
+T0917,2025-12-07,C9399,Current,Credit,41619.44,1169211.4,Education,Net Banking,Bengaluru
+T0918,2025-09-01,C7931,Savings,Debit,28196.55,1141014.85,Healthcare,Cash,Chennai
+T0919,2025-04-06,C2522,Savings,Debit,31571.24,1109443.61,Entertainment,Net Banking,Kolkata
+T0920,2025-04-25,C9638,Savings,Credit,46540.31,1155983.92,Salary,Net Banking,Bengaluru
+T0921,2025-02-10,C3093,Business,Debit,15089.62,1140894.3,Bills,Net Banking,Hyderabad
+T0922,2025-10-19,C1738,Savings,Credit,27594.62,1168488.92,Healthcare,Net Banking,Delhi
+T0923,2025-08-26,C2339,Savings,Debit,17837.34,1150651.58,Travel,Net Banking,Mumbai
+T0924,2025-04-04,C7819,Business,Debit,2358.41,1148293.17,Entertainment,Net Banking,Kolkata
+T0925,2025-08-19,C4066,Current,Debit,17132.59,1131160.58,Shopping,UPI,Kolkata
+T0926,2025-11-06,C2742,Salary,Debit,43593.63,1087566.95,Food,UPI,Bengaluru
+T0927,2025-03-01,C8817,Salary,Credit,8669.59,1096236.54,Healthcare,Net Banking,Hyderabad
+T0928,2025-11-13,C7471,Business,Debit,34564.05,1061672.49,Travel,Card,Mumbai
+T0929,2025-01-08,C1260,Current,Credit,5684.43,1067356.92,Food,Card,Bengaluru
+T0930,2025-11-29,C8139,Current,Credit,32522.02,1099878.94,Travel,Cash,Bengaluru
+T0931,2025-03-17,C2908,Current,Debit,21151.77,1078727.17,Shopping,Net Banking,Bengaluru
+T0932,2025-08-30,C4975,Current,Credit,43003.84,1121731.01,Salary,Net Banking,Delhi
+T0933,2025-06-20,C8074,Salary,Credit,5222.91,1126953.92,Education,Cash,Delhi
+T0934,2025-09-07,C8993,Current,Debit,24356.44,1102597.48,Food,UPI,Bengaluru
+T0935,2025-10-23,C5388,Salary,Debit,27707.46,1074890.02,Education,UPI,Bengaluru
+T0936,2025-11-15,C8147,Savings,Debit,22471.44,1052418.58,Shopping,Cash,Kolkata
+T0937,2025-04-09,C4802,Current,Debit,17257.98,1035160.6,Entertainment,Net Banking,Mumbai
+T0938,2025-05-31,C6902,Salary,Debit,47994.19,987166.41,Shopping,Card,Hyderabad
+T0939,2025-12-20,C3115,Current,Credit,33386.12,1020552.53,Bills,Card,Chennai
+T0940,2025-09-09,C9089,Business,Credit,39694.77,1060247.3,Bills,Card,Chennai
+T0941,2025-01-25,C5273,Business,Credit,18003.46,1078250.76,Shopping,Card,Chennai
+T0942,2025-01-17,C2867,Current,Credit,16952.96,1095203.72,Travel,Card,Bengaluru
+T0943,2025-05-13,C1764,Business,Debit,39265.8,1055937.92,Shopping,UPI,Kolkata
+T0944,2025-01-26,C2817,Savings,Debit,39969.45,1015968.47,Travel,UPI,Chennai
+T0945,2025-02-23,C4365,Business,Credit,31533.31,1047501.78,Shopping,Cash,Kolkata
+T0946,2025-08-15,C2626,Current,Debit,36654.34,1010847.44,Entertainment,Cash,Mumbai
+T0947,2025-03-04,C7811,Savings,Credit,22011.51,1032858.95,Bills,Net Banking,Hyderabad
+T0948,2025-05-27,C7101,Salary,Credit,4353.17,1037212.12,Entertainment,Card,Mumbai
+T0949,2025-09-29,C3260,Salary,Debit,39382.07,997830.05,Healthcare,Net Banking,Bengaluru
+T0950,2025-09-22,C8251,Current,Debit,47192.64,950637.41,Food,UPI,Delhi
+T0951,2025-06-23,C3692,Salary,Debit,20142.38,930495.03,Food,Net Banking,Delhi
+T0952,2025-12-05,C1947,Business,Credit,45135.31,975630.34,Healthcare,Net Banking,Kolkata
+T0953,2025-12-25,C6139,Business,Debit,36105.4,939524.94,Food,Cash,Chennai
+T0954,2025-11-09,C8310,Current,Credit,35044.72,974569.66,Education,Cash,Kolkata
+T0955,2025-07-27,C2380,Savings,Credit,44060.64,1018630.3,Entertainment,Net Banking,Kolkata
+T0956,2025-03-06,C9383,Business,Debit,10765.35,1007864.95,Entertainment,Card,Delhi
+T0957,2025-01-15,C5979,Salary,Debit,12142.85,995722.1,Travel,UPI,Hyderabad
+T0958,2025-05-13,C3043,Salary,Debit,6278.27,989443.83,Salary,UPI,Bengaluru
+T0959,2025-06-23,C9737,Current,Credit,40288.84,1029732.67,Entertainment,Cash,Hyderabad
+T0960,2025-12-08,C9514,Current,Credit,35746.11,1065478.78,Travel,Cash,Chennai
+T0961,2025-10-26,C6919,Salary,Credit,41159.85,1106638.63,Travel,Card,Kolkata
+T0962,2025-08-06,C2018,Salary,Debit,4189.16,1102449.47,Shopping,Net Banking,Mumbai
+T0963,2025-08-17,C9622,Salary,Credit,18527.78,1120977.25,Healthcare,Cash,Chennai
+T0964,2025-09-13,C9020,Salary,Debit,49825.94,1071151.31,Shopping,Card,Chennai
+T0965,2025-03-07,C3119,Savings,Debit,35586.41,1035564.9,Bills,Net Banking,Bengaluru
+T0966,2025-01-17,C7051,Savings,Credit,47209.07,1082773.97,Healthcare,UPI,Delhi
+T0967,2025-07-09,C3511,Savings,Debit,2110.08,1080663.89,Entertainment,Cash,Hyderabad
+T0968,2025-06-05,C3340,Current,Debit,24347.68,1056316.21,Healthcare,UPI,Hyderabad
+T0969,2025-05-26,C9008,Savings,Credit,9235.55,1065551.76,Travel,Cash,Delhi
+T0970,2025-01-23,C6074,Salary,Debit,24110.7,1041441.06,Entertainment,Net Banking,Bengaluru
+T0971,2025-11-07,C9270,Salary,Credit,38121.37,1079562.43,Education,Net Banking,Mumbai
+T0972,2025-06-16,C7711,Salary,Credit,40010.6,1119573.03,Bills,Net Banking,Hyderabad
+T0973,2025-10-04,C8259,Business,Credit,47908.17,1167481.2,Travel,Card,Kolkata
+T0974,2025-01-13,C3028,Savings,Debit,28096.11,1139385.09,Bills,UPI,Chennai
+T0975,2025-09-25,C9235,Savings,Credit,37552.87,1176937.96,Travel,Card,Delhi
+T0976,2025-05-21,C8278,Savings,Credit,12339.81,1189277.77,Entertainment,Net Banking,Chennai
+T0977,2025-01-24,C1381,Business,Debit,43112.52,1146165.25,Healthcare,Card,Bengaluru
+T0978,2025-01-13,C2491,Savings,Debit,19162.35,1127002.9,Travel,Card,Hyderabad
+T0979,2025-03-15,C2468,Current,Credit,12852.17,1139855.07,Salary,Net Banking,Kolkata
+T0980,2025-03-28,C6329,Current,Credit,30762.32,1170617.39,Food,UPI,Hyderabad
+T0981,2025-07-19,C7763,Business,Credit,16070.07,1186687.46,Salary,Net Banking,Delhi
+T0982,2025-01-27,C4874,Salary,Credit,12057.19,1198744.65,Healthcare,UPI,Hyderabad
+T0983,2025-02-01,C7669,Savings,Debit,23294.69,1175449.96,Education,UPI,Bengaluru
+T0984,2025-11-21,C1305,Business,Credit,45695.38,1221145.34,Travel,Card,Chennai
+T0985,2025-11-30,C7664,Salary,Credit,15300.18,1236445.52,Travel,Card,Mumbai
+T0986,2025-07-11,C9806,Salary,Credit,39122.98,1275568.5,Education,UPI,Delhi
+T0987,2025-08-26,C3742,Savings,Debit,32687.64,1242880.86,Food,Net Banking,Hyderabad
+T0988,2025-11-03,C7228,Business,Debit,41990.44,1200890.42,Bills,Cash,Delhi
+T0989,2025-03-24,C7476,Savings,Credit,15101.85,1215992.27,Shopping,Cash,Bengaluru
+T0990,2025-04-18,C6613,Business,Debit,44208.19,1171784.08,Education,Cash,Mumbai
+T0991,2025-12-06,C8533,Business,Debit,17147.33,1154636.75,Food,Card,Kolkata
+T0992,2025-01-02,C1156,Current,Debit,313.53,1154323.22,Healthcare,Net Banking,Bengaluru
+T0993,2025-10-03,C2270,Savings,Credit,39386.53,1193709.75,Education,UPI,Hyderabad
+T0994,2025-07-12,C1138,Savings,Debit,19398.88,1174310.87,Education,Cash,Mumbai
+T0995,2025-08-16,C1324,Business,Credit,11153.89,1185464.76,Entertainment,Card,Delhi
+T0996,2025-11-11,C4623,Current,Debit,40439.88,1145024.88,Education,Cash,Delhi
+T0997,2025-05-24,C4425,Savings,Debit,45234.93,1099789.95,Bills,Net Banking,Delhi
+T0998,2025-05-23,C4174,Current,Debit,8606.81,1091183.14,Travel,Card,Kolkata
+T0999,2025-02-03,C4734,Business,Credit,13055.26,1104238.4,Bills,UPI,Kolkata
+T1000,2025-12-14,C8437,Savings,Debit,34065.95,1070172.45,Healthcare,UPI,Hyderabad
